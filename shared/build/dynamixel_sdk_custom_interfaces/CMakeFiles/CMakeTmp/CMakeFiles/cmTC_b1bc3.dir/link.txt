@@ -1,0 +1,1 @@
+/usr/bin/cc  -v CMakeFiles/cmTC_b1bc3.dir/CMakeCCompilerABI.c.o -o cmTC_b1bc3 

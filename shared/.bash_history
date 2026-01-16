@@ -1,0 +1,551 @@
+exit
+ls
+cd robmob_ws/
+colcon build
+source install/setup.bash
+terminator
+exit
+ros2 run turtlesim im turtlesim_node
+source install/setup.bash
+ls
+cd robmob_ws/
+source install/setup.bash
+ros2 run turtlesim im turtlesim_node
+ros2 run turtlesim turtlesim_node
+cd robmob_ws/
+source install/setup.bash
+ros2 run my_teleop_joy my_teleop_joy_node 
+ros2 run joy joy_node --ros-args -p device:=/dev/input/js1
+cd add
+ls
+cd simulation_ws/
+ros2 launch turtlebot3_cartographer cartographer.launch.py use_sim_time:=True use_rviz:=True
+ros2 launch slam_toolbox online_async_launch.py use_sim_time:=True
+ros2 launch turtlebot3_cartographer cartographer.launch.py use_sim_time:=True use_rviz:=True
+ros2 run rviz2 rviz2 -d $(ros2 pkg prefix slam_toolbox)/share/slam_toolbox/config/slam_toolbox.rviz
+ros2 topic list
+ros2 launch turtlebot3_gazebo turtlebot3_house.launch.py
+ros2 launch turtlebot3_gazebo turtlebot3_world.launch.py
+ros2 launch turtlebot3_gazebo turtlebot3_house.launch.py
+ros2 launch turtlebot3_gazebo turtlebot3_world.launch.py
+ros2 run my_teleop_joy teleop_bot3_node 
+ros2 topic list
+ros2 run my_teleop_joy resol_path 
+ros2 run my_teleop_joy teleop_bot3_node 
+ros2 topic list
+ros2 run my_teleop_joy resol_path 
+ls
+cd robmob_ws/
+colcon build
+source install/setup.bash
+ros2 run my_teleop_joy resol_path 
+ros2 run joy joy_node --ros-args -p device:=/dev/input/js1
+ros2 run my_teleop_joy resol_path 
+ros2 topic list
+ros2 topic echo /odom
+ros2 topic echo /odom -r 1
+ros2 topic echo /odom -rate 1
+ros2 topic echo /odom --rate 1
+ros2 topic hz /odom
+ros2 topic bw /odom
+watch -n 1 "ros2 topic echo /odom --once"
+ros2 topic echo /odom
+ros2 topic echo /odom --field pose.pose
+ros2 topic echo /odom --field pose.pose.position.x
+ros2 topic echo /odom --field pose.pose.p
+ros2 topic echo /odom --field pose.pose
+ros2 topic echo /clicked_point
+ros2 topic echo /move_base_simple/goal 
+ros2 topic echo /clicked_point
+ros2 topic echo /initialpose
+ros2 topic echo /move_base_simple/goal 
+ros2 topic echo /a_star_path 
+ros2 topic info  /move_base_simple/goal 
+ros2 launch turtlebot3_cartographer cartographer.launch.py use_sim_time:=True use_rviz:=True
+ros2 launch turtlebot3_slam turtlebot3_slam.launch.py
+ros2 launch turtlebot3_navigation slam.launch.py
+ros2 launch turtlebot3_cartographer cartographer.launch.py use_sim_time:=True use_rviz:=True
+ros2 run joy joy_node --ros-args -p device:=/dev/input/js1
+ros2 launch turtlebot3_cartographer cartographer.launch.py use_sim_time:=True use_rviz:=True
+ls
+cd simulation_ws/
+colcon build --executor sequential
+terminator
+cd
+terminatore
+terminator
+ls
+cd robmob_ws/
+ls
+colcon build
+source install/setup.bash
+cd
+terminator
+exit
+ros2 topic list
+ros2 topic list
+ros2 run my_teleop_joy map_values_node 
+colcon build
+source install/setup.bash 
+ros2 run my_teleop_joy map_values_node 
+ros2 topic list
+ros2 launch nav2_bringup navigation_launch.py use_sim_time:=True
+ros2 launch turtlebot3_cartographer cartographer.launch.py use_sim_time:=True use_rviz:=True
+ros2 launch turtlebot3_gazebo turtlebot3_house.launch.py
+ros2 launch turtlebot3_gazebo turtlebot3_world.launch.py
+cd robmob_ws/
+colcon build
+source install/setup.bash
+terminator
+exit
+ros2 topic list
+ros2 launch turtlebot3_slam turtlebot3_slam.launch.py 
+ros2 launch slam_toolbox online_async_launch.py use_sim_time:=True
+ros2 launch slam_toolbox online_async_launch.py use_sim_time:=True use_rviz:=True
+ros2 launch slam_toolbox online_async_launch.py use_sim_time:=True
+ros2 launch turtlebot3_gazebo turtlebot3_world.launch.py
+rviz2
+clear
+ros2 run rviz2 rviz2
+ros2 run rviz2 rviz2 -d $(ros2 pkg prefix slam_toolbox)/share/slam_toolbox/config/slam_toolbox.rviz
+rviz2 -d ~/robmob_ws/src/slam_setup_tutorial/rviz/slam_toolbox_rviz_config.rviz
+rviz2 -d ~/robmob_ws/slam_toolbox_rviz_config.rviz
+ros2 launch turtlebot3_cartographer cartographer.launch.py use_sim_time:=True use_rviz:=True
+ros2 launch slam_setup_tutorial start_slam_toolbox.launch.py
+ros2 launch slam_setup_tutorial start_slam_toolbox.launch.py
+ros2 launch turtlebot3_gazebo turtlebot3_house.launch.py
+ros2 topic list
+ros2 topic list
+ros2 service list
+rviz2 -d ~/robmob_ws/slam_toolbox_rviz_config.rviz
+ls
+cd sr
+cd src/
+ls
+cd my_teleop_joy/
+ls
+cd test
+ros2 topic echo /global_costmap/costmap --once
+ros2 launch turtlebot3_gazebo turtlebot3_house.launch.py
+ros2 launch turtlebot3_gazebo turtlebot3_world.launch.py
+ros2 launch nav2_bringup navigation_launch.py use_sim_time:=True
+ros2 launch turtlebot3_cartographer cartographer.launch.py use_sim_time:=True use_rviz:=True
+ros2 run my_teleop_joy map_values_node 
+ros2 launch nav2_bringup navigation_launch.py use_sim_time:=True
+ros2 launch turtlebot3_gazebo turtlebot3_world.launch.py
+ros2 run my_teleop_joy map_values_node 
+clear
+ros2 topic list
+ros2 topic info /map
+ros2 topic echo /map --once
+ros2 launch turtlebot3_cartographer cartographer.launch.py use_sim_time:=True use_rviz:=True
+ros2 run my_teleop_joy resol_path 
+ros2 launch nav2_bringup navigation_launch.py use_sim_time:=True
+ros2 launch turtlebot3_cartographer cartographer.launch.py use_sim_time:=True use_rviz:=True
+ros2 run turtlebot3_teleop teleop_keyboard
+ros2 topic echo /mâp --once
+ros2 topic echo /map --once
+ros2 topic echo /map --field origin.position
+ros2 topic echo /map --field info.origin.position
+ros 2 topic echo /odom
+ros2 topic echo /odom
+ros2 topic echo /odom --field pose.pose.position
+ros2 topic echo /move_base_simple/goal
+ros2 topic echo /moclicked_point
+ros2 topic echo /clicked_point
+ros2 topic echo /clicked_point --field point
+ros2 launch turtlebot3_gazebo turtlebot3_world.launch.py
+ros2 run my_teleop_joy resol_path 
+colcon build
+source install/setup.bash
+ros2 run my_teleop_joy resol_path 
+clear
+ros2 topic echo /odom --field pose.pose.position
+ros2 topic list
+ros2 run my_teleop_joy resol_path 
+ros2 launch turtlebot3_cartographer cartographer.launch.py use_sim_time:=True use_rviz:=True
+ros2 launch turtlebot3_gazebo turtlebot3_world.launch.py
+ros2 topic echo /map --once
+ros2 run my_teleop_joy resol_path 
+clear
+ros2 topic echo /odom --once
+ros2 launch turtlebot3_cartographer cartographer.launch.py use_sim_time:=True use_rviz:=True
+ros2 topic echo /map
+ros2 topic echo /map --once
+info.origin.position --once
+ros2 launch turtlebot3_gazebo turtlebot3_world.launch.py
+ros2 topic echo /odom
+ros2 topic echo /odom --field pose.pose.position --once
+ros2 topic echo /clicked_point 
+ros2 topic echo /clicked_point --field point
+ros2 run turtlebot3_teleop teleop_keyboard
+ros2 run my_teleop_joy resol_path 
+clear
+ros2 run my_teleop_joy resol_path 
+ros2 run turtlebot3_teleop teleop_keyboard
+ros2 topic echo
+ros2 topic echo /map
+ros2 topic echo /map --once
+clear
+ros2 topic echo /map --once
+ros2 launch turtlebot3_gazebo turtlebot3_world.launch.py
+ros2 topic list
+ros2 service list
+rviz2
+ros2 launch turtlebot3_cartographer cartographer.launch.py use_sim_time:=True use_rviz:=True
+ros2 launch turtlebot3_gazebo turtlebot3_world.launch.py
+ros2 run my_teleop_joy resol_path 
+ros2 launch turtlebot3_gazebo turtlebot3_world.launch.py
+ros2 launch turtlebot3_gazebo turtlebot3_world.launch.py
+ros2 launch turtlebot3_cartographer cartographer.launch.py use_sim_time:=True use_rviz:=True
+ros2 run my_teleop_joy resol_path 
+ros2 launch turtlebot3_gazebo turtlebot3_world.launch.py
+ros2 launch turtlebot3_cartographer cartographer.launch.py use_sim_time:=True use_rviz:=True
+ros2 run my_teleop_joy resol_path 
+ros2 launch turtlebot3_cartographer cartographer.launch.py use_sim_time:=True use_rviz:=True
+ros2 launch turtlebot3_cartographer cartographer.launch.py use_sim_time:=True use_rviz:=True
+ros2 launch turtlebot3_gazebo turtlebot3_world.launch.py
+ros2 run my_teleop_joy resol_path 
+ros2 launch turtlebot3_cartographer cartographer.launch.py use_sim_time:=True use_rviz:=True
+ros2 launch turtlebot3_gazebo turtlebot3_world.launch.py
+ros2 run my_teleop_joy resol_path 
+ros2 launch turtlebot3_cartographer cartographer.launch.py use_sim_time:=True use_rviz:=True
+ros2 launch turtlebot3_gazebo turtlebot3_world.launch.py
+ros2 run my_teleop_joy resol_path 
+ros2 launch turtlebot3_cartographer cartographer.launch.py use_sim_time:=True use_rviz:=True
+ros2 run my_teleop_joy resol_path 
+ros2 launch turtlebot3_gazebo turtlebot3_world.launch.py
+ros2 launch turtlebot3_cartographer cartographer.launch.py use_sim_time:=True use_rviz:=True
+ros2 run my_teleop_joy teleop_bot3_node 
+ros2 run my_teleop_joy resol_path 
+ros2 run joy joy_node --ros-args -p device:=/dev/input/js1
+ros2 run my_teleop_joy resol_path 
+ros2 launch turtlebot3_cartographer cartographer.launch.py use_sim_time:=True use_rviz:=True
+ros2 launch turtlebot3_gazebo turtlebot3_world.launch.py
+ros2 launch turtlebot3_cartographer cartographer.launch.py use_sim_time:=True use_rviz:=True
+ros2 run my_teleop_joy resol_path 
+terminator
+cd robmob_ws/
+colcon build
+source install/setup.bash
+terminator
+cd src/
+ls
+ros2 pkg create slam_setup_tutorial
+cd slam_setup_tutorial
+mkdir launch
+mkdir params
+cd
+cd robmob_ws/
+colcon build
+source install/setup.bash
+ls
+cd src/
+cd slam_setup_tutorial/
+cd params/
+touch slam_toolbox_params.yaml
+cd..
+cd ..
+cd launch
+touch start_slam_toolbox.launch.py
+cd
+cd robmob_ws/
+colcon build --symlink-install
+source install/setup.bash
+colcon build --symlink-install
+source install/setup.bash
+terminator
+colcon build
+source /install.setup
+source /install/setup.bash
+source install/setup.bash
+clear
+terminator
+colcon build
+terminator
+source installl/setup.bash
+source install/setup.bash
+terminator
+source installl/setup.bash
+colcon build
+source installl/setup.bash
+source install/setup.bash
+terminator
+colcon build
+source install/setup.bash
+terminator
+colcon build
+source install/setup.bash
+terminator
+colcon build
+source install/setup.bash
+terminator
+join_docker.bash
+cd
+ls
+colcon build
+clear
+cd robmob_ws/
+colcon build
+source install/setup.bash 
+terminator
+colcon build
+source install/setup.bash 
+terminator
+colcon build
+source install/setup.bash 
+terminator
+source install/setup.bash 
+colcon build
+source install/setup.bash 
+terminator
+colcon build
+source install/setup.bash 
+terminator
+colcon build
+source install/setup.bash 
+terminator
+colcon build
+source install/setup.bash 
+terminator
+colcon build
+source install/setup.bash 
+terminator
+colcon build
+source install/setup.bash 
+colcon build
+source install/setup.bash 
+terminator
+colcon build
+source install/setup.bash 
+terminator
+colcon build
+source install/setup.bash 
+colcon build
+source install/setup.bash 
+colcon build
+source install/setup.bash 
+terminator
+colcon build
+terminator
+colcon build
+source install/setup.bash 
+terminator
+colcon build
+source install/setup.bash 
+terminator
+colcon build
+source install/setup.bash 
+terminator
+colcon build
+source install/setup.bash 
+terminator
+exit
+ros2 launch nav2_bringup navigation_launch.py use_sim_time:=True
+ros2 launch turtlebot3_cartographer cartographer.launch.py use_sim_time:=True use_rviz:=True
+ros2 action send_goal /navigate_to_pose nav2_msgs/action/NavigateToPose "
+pose:
+  header:
+    frame_id: map
+  pose:
+    position:
+      x: 1.5
+      y: -0.5
+      z: 0.0
+    orientation:
+      w: 1.0
+"
+ros2 action send_goal /navigate_to_pose nav2_msgs/action/NavigateToPose "
+pose:
+  header:
+    frame_id: map
+  pose:
+    position:
+      x: 0.5
+      y: 0.5
+      z: 0.0
+    orientation:
+      w: 1.0
+"
+clear
+ros2 lifecycle list
+ros2 action send_goal /navigate_to_pose nav2_msgs/action/NavigateToPose "
+pose:
+  header:
+    frame_id: map
+  pose:
+    position:
+      x: 0.5
+      y: 0.5
+      z: 0.0
+    orientation:
+      w: 1.0
+"
+ros2 action send_goal /navigate_to_pose nav2_msgs/action/NavigateToPose "
+pose:
+  header:
+    frame_id: map
+  pose:
+    position:
+      x: 0.5
+      y: 0.5
+      z: 0.0
+    orientation:
+      w: 1.0
+"
+ros2 action send_goal /navigate_to_pose nav2_msgs/action/NavigateToPose "
+pose:
+  header:
+    frame_id: map
+  pose:
+    position:
+      x: 1.0
+      y: 0.5
+      z: 0.0
+    orientation:
+      w: 1.0
+"
+ros2 action send_goal /navigate_to_pose nav2_msgs/action/NavigateToPose "
+pose:
+  header:
+    frame_id: map
+  pose:
+    position:
+      x: 0.0
+      y: 0.5
+      z: 0.0
+    orientation:
+      w: 1.0
+"
+ros2 action send_goal /navigate_to_pose nav2_msgs/action/NavigateToPose "
+pose:
+  header:
+    frame_id: map
+  pose:
+    position:
+      x: 0.0
+      y: 0.3
+      z: 0.0
+    orientation:
+      w: 1.0
+"
+ros2 action send_goal /navigate_to_pose nav2_msgs/action/NavigateToPose "
+pose:
+  header:
+    frame_id: map
+  pose:
+    position:
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    orientation:
+      w: 1.0
+"
+ros2 action send_goal /navigate_to_pose nav2_msgs/action/NavigateToPose "
+pose:
+  header:
+    frame_id: map
+  pose:
+    position:
+      x: 2.0
+      y: 0.0
+      z: 0.0
+    orientation:
+      w: 1.0
+"
+ros2 launch turtlebot3_gazebo turtlebot3_world.launch.py
+terminator
+exit
+ls
+cd robmob_ws/
+ls
+cd src/
+ls
+ros2 pkg create path_finding --build-type ament_python --dependencies rclpy
+exit
+clear
+cd robmob_ws/
+colcon build
+exit
+cd robmob_ws/
+colcon build
+git status
+cd
+exit
+cd robmob_ws/
+colcon build
+cd
+exit
+ros2 run my_teleop_joy resol_path
+ros2 run path_finding resol_path
+ros2 launch turtlebot3_gazebo turtlebot3_world.launch.py
+ros2 launch turtlebot3_cartographer cartographer.launch.py use_sim_time:=True use_rviz:=True
+cd robmob_ws/
+ros2 launch launcher lanceur_2.launch.py 
+source install/setup.bash
+ros2 launch launcher lanceur_2.launch.py 
+colcon build
+source install/setup.bash
+ros2 launch launcher lanceur_2.launch.py 
+colcon build
+source install/setup.bash
+ros2 launch launcher lanceur_2.launch.py 
+colcon build
+source install/setup.bash
+terminator
+exit
+ros2 launch launcher lanceur_2.launch.py 
+colcon build
+source install/setup.bash 
+ros2 launch launcher lanceur_2.launch.py 
+ros2 run tf2_tools view_frames.py
+ros2 run tf2_tools view_frames
+cd robmob_ws/
+colcon build
+source install/setup.bash
+ros2 launch launcher lanceur_2.launch.py 
+colcon build
+source install/setup.bash 
+ros2 launch launcher lanceur_2.launch.py 
+colcon build
+source install/setup.bash 
+ros2 launch launcher lanceur_2.launch.py 
+terminator
+exit
+ros2 topic list | grep inflated_obstacles
+ros2 topic echo /inflated_obstacles
+rviz2
+ros2 launch turtlebot3_cartographer cartographer.launch.py use_sim_time:=True use_rviz:=True
+ls
+ros2 run nav2_map_server map_saver_cli   -f ~/map   --ros-args -p topic:=/map
+ls
+ros2 run nav2_map_server map_saver_cli   -f ~/map_inflated   --ros-args -p topic:=/inflated_obstacles
+ros2 launch launcher lanceur_3.launch.py 
+ros2 topic echo /map
+ros2 topic echo /map --once
+clear
+ros2 launch launcher lanceur_3.launch.py 
+ros2 topic echo /map
+clear
+ros2 run path_finding test_counter 
+ros2 launch launcher lanceur_3.launch.py 
+cd robmob_ws/
+ls
+colcon build
+source ./install/setup.bash 
+terminator
+colcon build
+terminator
+source install/setup.bash 
+terminator 
+colcon build
+source install/setup.bash 
+terminator 
+colcon build
+source install/setup.bash 
+terminator 
+clear
+colcon build
+source install/setup.bash 
+terminator 
+exit

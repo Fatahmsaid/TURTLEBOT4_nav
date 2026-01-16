@@ -1,0 +1,12 @@
+/home/fatah/simulation_ws/build/dynamixel_sdk/CMakeFiles/uninstall.dir
+/home/fatah/simulation_ws/build/dynamixel_sdk/CMakeFiles/dynamixel_sdk_uninstall.dir
+/home/fatah/simulation_ws/build/dynamixel_sdk/CMakeFiles/dynamixel_sdk.dir
+/home/fatah/simulation_ws/build/dynamixel_sdk/CMakeFiles/ament_cmake_python_copy_dynamixel_sdk.dir
+/home/fatah/simulation_ws/build/dynamixel_sdk/CMakeFiles/ament_cmake_python_build_dynamixel_sdk_egg.dir
+/home/fatah/simulation_ws/build/dynamixel_sdk/CMakeFiles/test.dir
+/home/fatah/simulation_ws/build/dynamixel_sdk/CMakeFiles/edit_cache.dir
+/home/fatah/simulation_ws/build/dynamixel_sdk/CMakeFiles/rebuild_cache.dir
+/home/fatah/simulation_ws/build/dynamixel_sdk/CMakeFiles/list_install_components.dir
+/home/fatah/simulation_ws/build/dynamixel_sdk/CMakeFiles/install.dir
+/home/fatah/simulation_ws/build/dynamixel_sdk/CMakeFiles/install/local.dir
+/home/fatah/simulation_ws/build/dynamixel_sdk/CMakeFiles/install/strip.dir

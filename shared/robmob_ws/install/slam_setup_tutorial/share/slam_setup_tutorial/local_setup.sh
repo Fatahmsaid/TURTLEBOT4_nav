@@ -1,0 +1,1 @@
+/home/fatah/robmob_ws/build/slam_setup_tutorial/ament_cmake_environment_hooks/local_setup.sh
