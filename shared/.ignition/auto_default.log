@@ -1,0 +1,43 @@
+(2026-01-23T09:24:41.722252719) (2026-01-23T09:24:41.722296491) [Dbg] [gz.cc:161] Subscribing to [/gazebo/starting_world].
+(2026-01-23T09:24:41.722756623) (2026-01-23T09:24:41.722778387) [Dbg] [gz.cc:163] Waiting for a world to be set from the GUI...
+(2026-01-23T09:24:41.827309373) (2026-01-23T09:24:41.827338143) [Msg] Received world [depot.sdf] from the GUI.
+(2026-01-23T09:24:41.827451220) (2026-01-23T09:24:41.827468616) [Dbg] [gz.cc:167] Unsubs(2026-01-23T09:24:42.416878605) (2026-01-23T09:24:42.416895516) [Dbg] [Application.cc:92] Initializing application.
+(2026-01-23T09:24:42.615477974) (2026-01-23T09:24:42.615502310) [GUI] [Dbg] [Application.cc:555] Create main window
+(2026-01-23T09:24:45.886732154) (2026-01-23T09:24:45.886751186) [GUI] [Wrn] [Application.cc:797] [QT] qrc:/qml/StyleDialog.qml:112:3: QML Connections: Implicitly defined onFoo properties in Connections are deprecated. Use this syntax instead: function onFoo(<arguments>) { ... }
+(2026-01-23T09:24:45.886841281) (2026-01-23T09:24:45.886851187) [GUI] [Wrn] [Application.cc:797] [QT] qrc:/qml/StyleDialog.qml:105:3: QML Connections: Implicitly defined onFoo properties in Connections are deprecated. Use this syntax instead: function onFoo(<arguments>) { ... }
+(2026-01-23T09:24:45.886894936) (2026-01-23T09:24:45.886906865) [GUI] [Wrn] [Application.cc:797] [QT] qrc:/qml/StyleDialog.qml:98:3: QML Connections: Implicitly defined onFoo properties in Connections are deprecated. Use this syntax instead: function onFoo(<arguments>) { ... }
+(2026-01-23T09:24:45.890756019) (2026-01-23T09:24:45.890769491) [GUI] [Wrn] [Application.cc:797] [QT] qrc:qml/Main.qml:102:3: QML Connections: Implicitly defined onFoo properties in Connections are deprecated. Use this syntax instead: function onFoo(<arguments>) { ... }
+(2026-01-23T09:24:45.893331254) (2026-01-23T09:24:45.893340976) [GUI] [Wrn] [Application.cc:797] [QT] qrc:/qml/PluginMenu.qml:27:3: QML Connections: Implicitly defined onFoo properties in Connections are deprecated. Use this syntax instead: function onFoo(<arguments>) { ... }
+(2026-01-23T09:24:45.900712993) (2026-01-23T09:24:45.900726868) [GUI] [Dbg] [PathManager.cc:66] Requesting resource paths through [/gazebo/resource_paths/get]
+(2026-01-23T09:24:46.205879497) (2026-01-23T09:24:46.205903239) [GUI] [Wrn] [Application.cc:797] [QT] file::/Gazebo/GazeboDrawer.qml:242:3: QML Connections: Implicitly defined onFoo properties in Connections are deprecated. Use this syntax instead: function onFoo(<arguments>) { ... }
+(2026-01-23T09:24:46.236182089) (2026-01-23T09:24:46.236205219) [GUI] [Dbg] [Gui.cc:333] GUI requesting list of world names. The server may be busy downloading resources. Please be patient.
+(2026-01-23T09:24:51.236852806) (2026-01-23T09:24:51.237476277) [GUI] [Dbg] [Gui.cc:333] GUI requesting list of world names. The server may be busy downloading resources. Please be patient.
+(2026-01-23T09:24:56.238147414) (2026-01-23T09:24:56.238647582) [GUI] [Dbg] [Gui.cc:333] GUI requesting list of world names. The server may be busy downloading resources. Please be patient.
+(2026-01-23T09:25:01.239321579) (2026-01-23T09:25:01.239347108) [GUI] [Dbg] [Gui.cc:333] GUI requesting list of world names. The server may be busy downloading resources. Please be patient.
+(2026-01-23T09:25:02.432150360) (2026-01-23T09:25:02.432174241) [GUI] [Dbg] [SignalHandler.cc:141] Received signal[2].
+(2026-01-23T09:25:02.432236003) (2026-01-23T09:25:02.432253137) [GUI] [Dbg] [SignalHandler.cc:141] Received signal[2].
+(2026-01-23T09:25:06.239883019) (2026-01-23T09:25:06.240355111) [GUI] [Dbg] [Application.cc:140] Terminating application.
+(2026-01-23T09:25:06.240890328) (2026-01-23T09:25:06.240921368) [GUI] [Wrn] [Application.cc:797] [QT] qrc:qml/Main.qml:52: TypeError: Cannot read property 'dialogOnExitText' of null
+(2026-01-23T09:25:06.241052517) (2026-01-23T09:25:06.241077462) [GUI] [Wrn] [Application.cc:797] [QT] qrc:qml/Main.qml:54: TypeError: Cannot read property 'exitDialogShowCloseGui' of null
+(2026-01-23T09:25:06.241217475) (2026-01-23T09:25:06.241241642) [GUI] [Wrn] [Application.cc:797] [QT] qrc:qml/Main.qml:53: TypeError: Cannot read property 'exitDialogShowShutdown' of null
+(2026-01-23T09:25:06.241406475) (2026-01-23T09:25:06.241418110) [GUI] [Wrn] [Application.cc:797] [QT] qrc:qml/Main.qml:251: TypeError: Cannot read property 'showDrawer' of null
+(2026-01-23T09:25:06.241508986) (2026-01-23T09:25:06.241519401) [GUI] [Wrn] [Application.cc:797] [QT] qrc:/qml/SideDrawer.qml:93: TypeError: Cannot read property 'showDefaultDrawerOpts' of null
+(2026-01-23T09:25:06.241632616) (2026-01-23T09:25:06.241665508) [GUI] [Wrn] [Application.cc:797] [QT] qrc:/qml/IgnSplit.qml:56: TypeError: Cannot read property 'pluginCount' of null
+(2026-01-23T09:25:06.241792287) (2026-01-23T09:25:06.241806814) [GUI] [Wrn] [Application.cc:797] [QT] qrc:qml/Main.qml:41: TypeError: Cannot read property 'toolBarColorLight' of null
+(2026-01-23T09:25:06.241902846) (2026-01-23T09:25:06.241918008) [GUI] [Wrn] [Application.cc:797] [QT] qrc:qml/Main.qml:42: TypeError: Cannot read property 'toolBarTextColorLight' of null
+(2026-01-23T09:25:06.242007454) (2026-01-23T09:25:06.242020377) [GUI] [Wrn] [Application.cc:797] [QT] qrc:qml/Main.qml:43: TypeError: Cannot read property 'toolBarColorDark' of null
+(2026-01-23T09:25:06.242108155) (2026-01-23T09:25:06.242121189) [GUI] [Wrn] [Application.cc:797] [QT] qrc:qml/Main.qml:44: TypeError: Cannot read property 'toolBarTextColorDark' of null
+(2026-01-23T09:25:06.242203900) (2026-01-23T09:25:06.242218298) [GUI] [Wrn] [Application.cc:797] [QT] qrc:qml/Main.qml:45: TypeError: Cannot read property 'pluginToolBarColorLight' of null
+(2026-01-23T09:25:06.242300356) (2026-01-23T09:25:06.242312205) [GUI] [Wrn] [Application.cc:797] [QT] qrc:qml/Main.qml:46: TypeError: Cannot read property 'pluginToolBarTextColorLight' of null
+(2026-01-23T09:25:06.242392463) (2026-01-23T09:25:06.242402526) [GUI] [Wrn] [Application.cc:797] [QT] qrc:qml/Main.qml:47: TypeError: Cannot read property 'pluginToolBarColorDark' of null
+(2026-01-23T09:25:06.242480189) (2026-01-23T09:25:06.242490539) [GUI] [Wrn] [Application.cc:797] [QT] qrc:qml/Main.qml:48: TypeError: Cannot read property 'pluginToolBarTextColorDark' of null
+(2026-01-23T09:25:06.242566977) (2026-01-23T09:25:06.242577931) [GUI] [Wrn] [Application.cc:797] [QT] qrc:qml/Main.qml:50: TypeError: Cannot read property 'defaultExitAction' of null
+(2026-01-23T09:25:06.242703196) (2026-01-23T09:25:06.242714181) [GUI] [Wrn] [Application.cc:797] [QT] qrc:qml/Main.qml:51: TypeError: Cannot read property 'showDialogOnExit' of null
+(2026-01-23T09:25:06.242812911) (2026-01-23T09:25:06.242828677) [GUI] [Wrn] [Application.cc:797] [QT] qrc:qml/Main.qml:55: TypeError: Cannot read property 'exitDialogShutdownText' of null
+(2026-01-23T09:25:06.242940033) (2026-01-23T09:25:06.242955050) [GUI] [Wrn] [Application.cc:797] [QT] qrc:qml/Main.qml:56: TypeError: Cannot read property 'exitDialogCloseGuiText' of null
+(2026-01-23T09:25:06.243056745) (2026-01-23T09:25:06.243072584) [GUI] [Wrn] [Application.cc:797] [QT] qrc:qml/Main.qml:66: TypeError: Cannot read property 'toolBarColorLight' of null
+(2026-01-23T09:25:06.243176228) (2026-01-23T09:25:06.243188935) [GUI] [Wrn] [Application.cc:797] [QT] qrc:qml/Main.qml:76: TypeError: Cannot read property 'toolBarTextColorLight' of null
+(2026-01-23T09:25:06.243310037) (2026-01-23T09:25:06.243321594) [GUI] [Wrn] [Application.cc:797] [QT] qrc:/qml/PluginMenu.qml:126: TypeError: Cannot call method 'PluginListModel' of null
+(2026-01-23T09:25:06.243471169) (2026-01-23T09:25:06.243482499) [GUI] [Wrn] [Application.cc:797] [QT] qrc:qml/Main.qml:219: TypeError: Cannot read property 'showPluginMenu' of null
+(2026-01-23T09:25:06.243577530) (2026-01-23T09:25:06.243588738) [GUI] [Wrn] [Application.cc:797] [QT] qrc:qml/Main.qml:202: TypeError: Cannot read property 'showDrawer' of null
+(2026-01-23T09:25:06.243713042) (2026-01-23T09:25:06.243752082) [GUI] [Wrn] [Application.cc:797] [QT] qrc:qml/Main.qml:188: TypeError: Cannot read property 'showDrawer' of null

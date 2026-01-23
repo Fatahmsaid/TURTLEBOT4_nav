@@ -1,0 +1,4 @@
+source;share/raliement_points/local_setup.bash
+source;share/raliement_points/local_setup.dsv
+source;share/raliement_points/local_setup.sh
+source;share/raliement_points/local_setup.zsh

@@ -13,6 +13,8 @@ setup(
         ('share/' + package_name + '/launch', ['launch/lanceur_1.launch.py']),
         ('share/' + package_name + '/launch', ['launch/lanceur_2.launch.py']),
         ('share/' + package_name + '/launch', ['launch/lanceur_3.launch.py']),
+        ('share/' + package_name + '/launch', ['launch/lanceur_3_reel.launch.py']),
+        ('share/' + package_name + '/launch', ['launch/launceur_3_reel_cartographer.launch.py']),
     ],
     install_requires=['setuptools'],
     zip_safe=True,

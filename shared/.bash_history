@@ -549,3 +549,242 @@ colcon build
 source install/setup.bash 
 terminator 
 exit
+cd robmob_ws/
+source install/setup.
+source install/setup.bash 
+clear
+ros2 launch launcher lanceur_3.launch.py 
+terminator
+exit
+ros2 run navigation raliement_points
+ros2 launch launcher lanceur_3.launch.py 
+ros2 run navigation raliement_points 
+cd robmob_ws/
+cd src/
+ls
+ros2 pkg create navigation   --build-type ament_cmake   --dependencies rclcpp geometry_msgs nav_msgs tf2 tf2_ros tf2_geometry_msgs
+cd ..
+colcon build --packages-select raliement_points
+source install/setup.bash 
+clear
+terminator
+colcon build --packages-select navigation
+source install/setup.bash 
+terminator
+exit
+ros_turtle
+ros_daemon_restart
+ros2 topic list
+clear
+ros2 launch launcher lanceur_3_reel
+cd install/launcher/share/launcher
+ls
+clear
+cd
+cd robmob_ws/
+ros2 launch launcher lanceur_3_reel
+ros2 pkg prefix launcher
+cd install/launcher
+ls
+cd share/
+ls
+cd launcher/
+ls
+exit
+ssh ubuntu@IP_TURTLEBOT
+ssh ubuntu@192.168.42.10
+ros_turtle
+clear
+ros_deamon_restart
+ros_daemon_restart
+clear
+ros2 topic list
+clear
+ros2 launch launcher lanceur_3_reel.launch.py
+ros2 topic list | grep map
+ros_turtle
+ros2 topic list
+ssh ubuntu@192.168.42.10
+cd robmob_ws/
+colcon build
+source install/setup.bash 
+terminator 
+colcon build
+source install/setup.bash 
+terminator 
+clear
+ros launch launcher lanceur_3
+source /opt/ros/humble/setup.bash 
+ros launch launcher lanceur_3
+ros2 launch launcher lanceur_3
+ros2 launch launcher lanceur_3.launch.py
+clear
+terminator
+colcon build
+source /opt/ros/humble/setup.bash 
+terminator
+exit
+ros2 launch turtlebot4_viz view_robot.launch.py
+ros_turtle
+ros_daemon_restart
+ros2 launch turtlebot4_viz view_robot.launch.py
+ros_turtle
+ros_daemon_restart
+ros2 run path_finding resol_path_inflated
+ros_turtle
+ros_daemon_restart
+ros2 topic list | grep goal 
+ros2 topic echo /move_base_simple/goal
+ros2 launch turtlebot4_navigation slam.launch.py
+clear
+ros2 launch turtlebot4_navigation slam.launch.py
+ros_turtle
+ros_daemon_restart
+clear
+ros2 launch turtlebot4_navigation slam.launch.py
+ros2 launch launcher lanceur_3_reel.launch.py
+ros_turtle
+ros_daemon_restart
+ros2 launch launcher lanceur_3_reel.launch.py
+clear
+ros2 topic list
+ssh ubuntu@192.168.42.10
+ros_turtle
+ros_daemon_restart
+ros_turtle
+ros_daemon_restart
+ros2 launch launcher lanceur_3_reel_cartographer.launch.py
+ros2 launch launcher lanceur_3_reel_cartographer.py
+ros_turtle
+ros_daemon_restart
+ros_turtle
+ros_daemon_restart
+zviz2
+rviz2
+clear
+ros_turtle
+ros_daemon_restart
+ros2 topic list
+ros2 topic echo /move_base_simple/goal
+ros2 topic e info move_base_simple/goal
+ros2 topic e info /move_base_simple/goal
+ros2 topic info /move_base_simple/goal
+ros2 topic echo /move_base_simple/goal
+ros2 topic list | grep goal
+ros2 topic info /move_base_simple/goal
+ros2 topic echo /move_base_simple/goal
+ros2 topic list | grep goal
+ros2 topic echo /move_base_simple/goal
+clear
+ros2 run navigation raliement_points 
+ros_turtle
+ros_daemon_restart
+clear
+ros2 launch launcher lanceur_3_reel_cartographer.launch.py
+ros2 launch launcher launceur_3_reel_cartographer.launch.py
+clear
+ros2 launch launcher launceur_3_reel.launch.py
+ros2 launch launcher lanceur_3_reel.launch.py
+ssh ubuntu@192.168.42.10
+ros2 launch launcher lanceur_3_reel.launch.py
+ssh ubuntu@192.168.42.10
+ros_turtle
+ros_daemon_restart
+clear
+ros2 topic list
+ros_turtle
+ros_daemon_restart
+clear
+ros2 run navigation raliement_points 
+ros_turtle
+ros_daemon_restart
+clear
+ros2 launch launcher lanceur_3_reel.launch.py
+clear
+ros2 topic list
+ros2 topic echo /battery_state
+ros2 launch launcher lanceur_3_reel.launch.py
+cd robmob_ws/
+colcon build
+terminator 
+colcon build
+source install/setup.bash 
+clear
+terminator
+source install/setup.bash 
+colcon build
+source install/setup.bash 
+terminator 
+colcon build
+source install/setup.bash 
+terminator 
+exit
+ssh ubuntu@192.168.42.20
+terminator 
+exit
+ros_turtle
+ros_daemon_restart
+ros2 topic info //a_star_path
+ros2 topic info /a_star_path
+ros2 topic echo /a_star_path
+ros_turtle
+ros_daemon_restart
+ros2 topic list
+ros2 run navigation raliement_points 
+ros_turtle
+ros_daemon_restart
+ros2 launch launcher lanceur_3_reel.launch.py
+ssh ubuntu@192.168.42.20
+ros_turtle
+ros_daemon_restart
+clear
+ros_turtle
+ros_daemon_restart
+clear
+ros_turtle
+ros_daemon_restart
+clear
+ros_turtle
+ros_daemon_restart
+clear
+ssh ubuntu@192.168.42.20
+ros_turtle
+ros_daemon_restart
+ros2 topic list
+terminator 
+cd robmob_ws/
+colcon build
+source install/setup.bash 
+terminator 
+who
+last
+w
+exit
+ros_turtle
+ros_daemon_restart
+ros2 topic list
+clear
+ros2 node list
+ps aux | grep /jot_node
+kill 529
+ps aux | grep /joy_node
+kill 428
+kill 531
+ros2 topic list
+ros2 topic list | move_base
+ros2 topic list |grep  move_base
+ps aux | grep /joy_node
+kill 617
+ros_turtle
+ros_daemon_restart
+ros2 launch launcher lanceur_3_reel.launch.py
+ros_turtle
+ros_daemon_restart
+ros2 run navigation raliement_points 
+ssh ubuntu@192.168.42.10
+cd robmob_ws/
+colcon build
+source install/setup.
+source install/setup.bash 
+terminator 
+exit

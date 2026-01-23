@@ -1,0 +1,16 @@
+/home/fatah/robmob_ws/install/navigation/lib/navigation/raliement_points
+/home/fatah/robmob_ws/install/navigation/share/ament_index/resource_index/package_run_dependencies/navigation
+/home/fatah/robmob_ws/install/navigation/share/ament_index/resource_index/parent_prefix_path/navigation
+/home/fatah/robmob_ws/install/navigation/share/navigation/environment/ament_prefix_path.sh
+/home/fatah/robmob_ws/install/navigation/share/navigation/environment/ament_prefix_path.dsv
+/home/fatah/robmob_ws/install/navigation/share/navigation/environment/path.sh
+/home/fatah/robmob_ws/install/navigation/share/navigation/environment/path.dsv
+/home/fatah/robmob_ws/install/navigation/share/navigation/local_setup.bash
+/home/fatah/robmob_ws/install/navigation/share/navigation/local_setup.sh
+/home/fatah/robmob_ws/install/navigation/share/navigation/local_setup.zsh
+/home/fatah/robmob_ws/install/navigation/share/navigation/local_setup.dsv
+/home/fatah/robmob_ws/install/navigation/share/navigation/package.dsv
+/home/fatah/robmob_ws/install/navigation/share/ament_index/resource_index/packages/navigation
+/home/fatah/robmob_ws/install/navigation/share/navigation/cmake/navigationConfig.cmake
+/home/fatah/robmob_ws/install/navigation/share/navigation/cmake/navigationConfig-version.cmake
+/home/fatah/robmob_ws/install/navigation/share/navigation/package.xml
