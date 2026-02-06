@@ -9,7 +9,7 @@ def generate_launch_description():
     return LaunchDescription([
 
         # ==============================
-        # 🌍 SIMULATION TURTLEBOT4
+        #  SIMULATION TURTLEBOT4
         # ==============================
         IncludeLaunchDescription(
             PythonLaunchDescriptionSource([
@@ -25,7 +25,7 @@ def generate_launch_description():
         ),
 
         # ==============================
-        # 🗺️ SLAM (équivalent Cartographer)
+        # SLAM (équivalent Cartographer)
         # ==============================
         TimerAction(
             period=10.0,
@@ -43,7 +43,7 @@ def generate_launch_description():
         ),
 
         # ==============================
-        # 🎮 JOYSTICK
+        # JOYSTICK
         # ==============================
         TimerAction(
             period=15.0,
@@ -59,7 +59,7 @@ def generate_launch_description():
         ),
 
         # ==============================
-        # 🕹️ TELEOP (adapte ton node)
+        # TELEOP (adapte ton node)
         # ==============================
         TimerAction(
             period=20.0,
@@ -74,7 +74,7 @@ def generate_launch_description():
         ),
 
         # ==============================
-        # 🧭 PATH FINDING (inchangé)
+        #  PATH FINDING (inchangé)
         # ==============================
         TimerAction(
             period=25.0,

@@ -788,3 +788,234 @@ source install/setup.
 source install/setup.bash 
 terminator 
 exit
+cd robmob_ws/
+colcon build
+source install/setup.bash 
+exit
+ros2 launch launcher lanceur_3.launch.py
+ros2 topic echo /move_base_simple/goal
+ros2 topic list | grep goal
+ros2 topic echo /move_base_simple/goal
+source /opt/ros/humble/setup.bash 
+ros2 topic echo /move_base_simple/goal
+ros2 install/setup.bash 
+source  install/setup.bash 
+ros2 topic echo /move_base_simple/goal
+ros2 run navigation raliement_points 
+ros2 topic list
+ros2 topic proto /move_base_simple/goal
+ros2 interface  proto /move_base_simple/goal
+ros2 topic pub /move_base_simple/goal geometry_msgs/msg/PoseStamped "{
+  header: {frame_id: 'map'},
+  pose: {
+    position: {x: 0.0, y: 0.0, z: 0.0},
+    orientation: {x: 0.0, y: 0.0, z: 0.0, w: 1.0}
+  }
+}"
+ros2 launch launcher lanceur_3.launch.py
+ros2 topic list | grep goal
+ros2 topic echo /move_base_simple/goal
+cd robmob_ws/
+colcon build
+source install/setup.bash 
+terminator
+colcon build
+source install/setup.bash 
+terminator
+colcon buildA
+source install/setup.bash 
+terminator
+exit
+ros2 topic list
+ros2 topic echo /odom
+ros2 topic info /odom
+ros2 topic echo /odom
+ros2 launch launcher lanceur_3.launch.py
+ros2 topic echo /move_base_simple/goal
+source /opt/ros/humble/setup.bash
+unset PYTHONPATH
+ros2 topic echo /move_base_simple/goal
+ros2 topic info /move_base_simple/goal
+ros2 run navigation raliement_points
+terminator
+clear
+exit
+ros2 topic echo /encodeur
+ros2 topic list | grep goal
+ros2 topic echo /move_base_simple/goal
+rviz2
+ros2 topic pub --once /move_base_simple/goal geometry_msgs/msg/PoseStamped "{
+  header: {frame_id: 'map'},
+  pose: {position: {x: 1.0, y: 0.0, z: 0.0}, orientation: {w: 1.0}}
+}" --once
+ros2 topic pub /move_base_simple/goal geometry_msgs/msg/PoseStamped "{
+  header: {frame_id: 'map'},
+  pose: {
+    position: {x: 0.5, y: 0.5, z: 0.0},
+    orientation: {x: 0.0, y: 0.0, z: 0.0, w: 0.0}
+  }
+}"
+ros2 topic pub /move_base_simple/goal geometry_msgs/msg/PoseStamped "{
+  header: {frame_id: 'map'},
+  pose: {
+    position: {x: 1.0, y: 1.2, z: 0.0},
+    orientation: {x: 0.0, y: 0.0, z: 0.0, w: 0.0}
+  }
+}" --once
+ros2 launch launcher lanceur_3.launch.py
+ros2 run navigation raliement_points
+cd robmob_ws/
+source install/setup.bash 
+terminator
+exit
+cd robmob_ws/
+ros2 pkg create exploration --build-type ament_cmake --dependencies rclcpp nav_msgs geometry_msgs
+exit
+source install/setup.bash 
+ros2 run my_teleop_joy start_point_return_node 
+source install/setup.bash 
+ros2 run navigation raliement_points 
+ros2 topic list
+ros2 topic echo /move_base_simple/goal
+ros2 topic echo /movecmd_vel
+ros2 topic echo /cmd_vel
+ros2 topic echo /move_base_simple/goal
+ros2 node list
+ros2 node kill /teleop_bot3_node
+ps aux | grep teleop
+ps aux | grep teleop_bot3_node
+kill 1918
+kill 1413
+ros2 topic list
+ros2 node list
+source install/setup.bash 
+ros2 launch launcher lanceur_3.launch.py 
+ls
+cd robmob_ws/
+ls
+rm -rf exploration/
+cd src/
+ros2 pkg create exploration --build-type ament_cmake --dependencies rclcpp nav_msgs geometry_msgs
+cd ..
+source install/setup.bash 
+colcon build --packages-select my_teleop_joy
+source install/setup.bash 
+terminator
+exit
+ros2 run navigation raliement_points 
+clear
+ros launch launcher lanceur_3.launch.py
+source /opt/ros/humble/setup.bash 
+ros launch launcher lanceur_3.launch.py
+ros2 launch launcher lanceur_3.launch.py
+ros2 run navigation raliement_points 
+ros2 run my_teleop_joy start_point_return_node 
+ros2 launch launcher lanceur_3.launch.py 
+ros2 run navigation exploration_node
+ros2 run navigation raliement_points 
+ros run my_teleop_joy start_point_return
+ros2 run my_teleop_joy start_point_return
+ros2 run my_teleop_joy start_point_return_node 
+terminator 
+cd robmob_ws/
+source install/setup.bash 
+terminator 
+colcon build --packages-select navigation
+source install/setup.bash 
+terminator
+colcon build --packages-select my_teleop_joy
+colcon build --packages-select exploration
+source install/setup.bash 
+terminator
+colcon build --packages-select exploration
+exit
+ros2 topic echo /move_base_simple/goal
+clear
+ros2 topic echo /move_base_simple/goal
+clear
+ros2 topic echo /move_base_simple/goal
+ros2 topic echo /m/move_base_simple/goal
+ros2 topic echo /move_base_simple/goal
+clear
+ros2 run my_teleop_joy start_point_return_node 
+ros2 pkg prefix turtlebot3_cartographer
+ls /home/fatah/simulation_ws/install/turtlebot3_cartographer/share/turtlebot3_cartographer/config
+pwd
+cd ..
+cd simulation_ws/
+ls
+find . -type f -name "*.rviz"
+gedit src/turtlebot3/turtlebot3_cartographer/rviz/tb3_cartographer.rviz
+ros2 pkg list
+ros2 run navigation raliement_points 
+source install/setup.bash 
+ros2 run path_finding resol_path_inflated 
+ros2 run exploration exploration_node
+colcon build --packages-select exploration
+source install/setup.bash 
+ros2 run exploration exploration_node
+colcon build --packages-select exploration
+source install/setup.bash 
+colcon build --packages-select exploration
+ros2 run exploration exploration_node
+colcon build --packages-select exploration
+source install/setup.bash 
+ros2 run exploration exploration_node
+colcon build --packages-select exploration
+source install/setup.bash 
+ros2 run exploration exploration_node
+colcon build --packages-select exploration
+source install/setup.bash 
+ros2 run exploration exploration_node
+colcon build --packages-select exploration
+source install/setup.bash 
+ros2 run exploration exploration_node
+colcon build --packages-select exploration
+source install/setup.bash 
+ros2 run exploration exploration_node
+colcon build --packages-select exploration
+source install/setup.bash 
+ros2 run exploration exploration_node
+colcon build --packages-select exploration
+source install/setup.bash 
+ros2 run exploration exploration_node
+colcon build --packages-select exploration
+source install/setup.bash 
+colcon build --packages-select exploration
+ros2 run exploration exploration_node
+colcon build --packages-select launcher
+source install/setup.bash 
+rviz2
+ros2 launch launcher lanceur_3.launch.py 
+coclon build --packages-select path_finding
+colcon build --packages-select path_finding
+source install/setup.bash 
+colcon build --packages-select path_finding
+source install/setup.bash 
+colcon build --packages-select path_finding
+ros2 launch launcher lanceur_3.launch.py 
+colcon build --packages-select path_finding
+source install/setup.bash 
+ros2 launch launcher lanceur_3.launch.py 
+colcon build --pakcages-select launcher
+colcon build --packages-select launcher
+source install/setup.bash 
+ros2 launch launcher lanceur_2.launch.py 
+ros2 launch launcher lanceur_2.launch.py
+source install/setup.
+source install/setup.bash 
+ros2 launch launcher lanceur_2.launch.py
+colcon build --packages-select launcher
+source install/setup.bash 
+ros2 launch launcher lanceur_2.launch.py
+colcon build --packages-select launcher
+source install/setup.bash 
+ros2 launch launcher lanceur_2.launch.py
+cd robmob_ws/
+colcon build --pachages-select navigation
+colcon build --packages-select navigation
+source install/
+source install/setup.bash 
+clear
+terminator
+exit

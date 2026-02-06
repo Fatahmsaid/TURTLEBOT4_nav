@@ -26,6 +26,7 @@ setup(
         'console_scripts': [
             'my_teleop_joy_node = my_teleop_joy.my_teleop_joy_node:main',
             'teleop_bot3_node = my_teleop_joy.teleop_bot3_node:main',
+            'start_point_return_node = my_teleop_joy.start_point_return:main',
         ],
     },
 )

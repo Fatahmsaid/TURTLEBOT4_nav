@@ -74,6 +74,20 @@ def generate_launch_description():
         ),
 
 
+        TimerAction(
+            period=30.0,
+            actions=[
+                Node(
+                    package='navigation',
+                    executable='raliement_points',
+                    name='raliement_points',
+                    output='screen'
+                )
+            ]
+        ),
+        
+
+
 
         # le noeud de navigation
         
