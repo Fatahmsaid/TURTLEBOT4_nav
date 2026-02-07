@@ -4,6 +4,9 @@
 # - Applique un algorithme A* codé "maison"
 # - Publie le chemin sous forme de nav_msgs/Path
 
+#### sur python l'interpreteur donne les types, et donc ralentis le code. Faut typer toutes les variables (int, float, str....)
+#### 
+
 
 import rclpy
 from rclpy.node import Node
@@ -34,8 +37,9 @@ class ResolPath(Node):
         # self.create_subscription(Odometry,'/odom',self.odom_callback,10)
 
         # Abonnement à la position souhaité du robot (goal)
-        self.create_subscription(PoseStamped, '/move_base_simple/goal', self.goal_callback, 10)
-
+        self.create_subscription(PoseStamped, '/move_base_simple/goal', self.goal_callback, 10) # queue courtes toujours par défaut à 1, pour pas cacher les problèmes de flux de données
+        # le fait qaue ce soit à 1 aussi ....
+        # c'est d'autant le as ici car on a une donnée que à chaque fois qu'on clique dans RViz, pas besoin de stocker les anciennes données
 
 
 
@@ -43,7 +47,7 @@ class ResolPath(Node):
         self.path_pub = self.create_publisher(Path,'/a_star_path',10)
 
         # Publication de la carte avec obstacles agrandis
-        self.inflated_obstacles = self.create_publisher(OccupancyGrid,'/inflated_obstacles',10)
+        self.inflated_obstacles = self.create_publisher(OccupancyGrid,'/inflated_obstacles',10) # pareil ici, faut mettre à 1 
 
 
 
@@ -90,7 +94,7 @@ class ResolPath(Node):
 
         except Exception as e:
             self.get_logger().warn(f"TF map->base_link indisponible: {e}")
-            self.robot_pose = None
+            self.robot_pose = None # faut prendre ça en compte
 
 
 
@@ -146,7 +150,7 @@ class ResolPath(Node):
             dy = new_goal[1] - self.goal_world[1]
             if abs(dx) < EPS and abs(dy) < EPS:
                 self.get_logger().info(f"Goal identique : {new_goal}, pas de recalcul")
-                return
+                #return
 
         # Goal modifié -> mettre à jour et autoriser recalcul
         self.goal_world = new_goal
@@ -311,12 +315,20 @@ class ResolPath(Node):
 
 
         # Vérifier que start et goal sont valides et libres
-        if not self.is_free(*start):
-              self.get_logger().warning(f"Start invalide ou occupé: {start}")
-              return
+        #if not self.is_free(*start):
+          #    self.get_logger().warning(f"Start invalide ou occupé: {start}")
+           #   return
+        #if not self.is_free(*goal):
+         #   self.get_logger().warning(f"Goal invalide ou occupé: {goal}")
+          #  return
+            
         if not self.is_free(*goal):
-            self.get_logger().warning(f"Goal invalide ou occupé: {goal}")
-            return
+        	gx: int = goal[0]
+        	gy: int = goal[1]
+        	cell_value: int = int(self.map[gy][gx])
+        	
+        	self.get_logger().warning(f"Goal invalide ou occupé: {goal} | valeur cellule = {cell_value}")
+        	return
 
         self.get_logger().info(f"Start (map) : {start}")
         self.get_logger().info(f"Goal  (map) : {goal}")

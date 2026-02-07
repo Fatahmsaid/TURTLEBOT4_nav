@@ -28,54 +28,12 @@ def generate_launch_description():
                     ]),
                     launch_arguments={
                         'use_sim_time': 'True',
-                        'use_rviz': 'True'
+                        'use_rviz': 'False'
                     }.items()
                 )
             ]
         ),
 
-
-        # le noued joy_stick
-        TimerAction(
-            period=15.0,
-            actions=[
-                Node(
-                    package='joy',
-                    executable='joy_node',
-                    name='joy_node',
-                    parameters=[{"device": "/dev/input/js1"}],  
-                    output='screen'
-                )
-            ]
-        ),
-
-
-        # le noeud de teloperation
-        TimerAction(
-            period=20.0,
-            actions=[
-                Node(
-                    package='my_teleop_joy',
-                    executable='teleop_bot3_node',
-                    name='teleop_bot3_node',
-                    output='screen'
-                )
-            ]
-        ),
-        
-        
-        # le noeud de path finding
-        TimerAction(
-            period=25.0,
-            actions=[
-                Node(
-                    package='path_finding',
-                    executable='resol_path',
-                    name='resol_path',
-                    output='screen'
-                )
-            ]
-        ),
         
         
     ])

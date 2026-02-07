@@ -13,6 +13,12 @@ class JoyTeleop(Node):
 
     def com(self, msg):
         twist = Twist()
+        
+        if abs(msg.axes[0]) < 0.001 and abs(msg.axes[1]) < 0.001:
+            return
+
+    	
+
         twist.linear.x = msg.axes[1] * self.linear_scale   # partie joy vertical
         twist.angular.z = msg.axes[0] * self.angular_scale # partie joy horizontal
         self.pub.publish(twist)

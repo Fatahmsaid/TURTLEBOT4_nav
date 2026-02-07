@@ -13,6 +13,12 @@ class JoyTeleop(Node):
 
     def com(self, msg):
         twist = Twist()
+        
+        if abs(msg.axes[0]) < 0.001 and abs(msg.axes[1]) < 0.001:
+            return
+
+    	
+
         twist.linear.x = msg.axes[1] * self.linear_scale   # partie joy vertical
         twist.angular.z = msg.axes[0] * self.angular_scale # partie joy horizontal
         self.pub.publish(twist)
@@ -25,10 +31,11 @@ def main():
     rclpy.shutdown()
 
 
+
 # lancer les noeuds dans le diao
 # on utulise cartographer mais peut etre se renseigner sur slam_toolbox
 # ros2 run joy joy_node --ros-args -p device:=/dev/input/js1
-
+# ros2 topic echo /joy --qos-reliability reliable
 
 # docker exec -it -u root turtlebot4 bash
 

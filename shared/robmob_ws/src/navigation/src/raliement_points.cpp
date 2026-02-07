@@ -40,7 +40,7 @@ public:
 
 private:
     /* -------------------- PARAMÈTRES -------------------- */
-    double path_percentage_ = 0.15;   // % de points conservés
+    double path_percentage_ = 0.4;   // % de points conservés
     double goal_tolerance_ = 0.05;   // m
     double linear_speed_  = 0.1;    // m/s
     double kp_ang_        = 1.5;     // gain angulaire
@@ -78,7 +78,7 @@ private:
             waypoints_.push_back(msg->poses[i]);
 
         RCLCPP_INFO(this->get_logger(),
-            "Nouveau path reçu : %zu points → %zu retenus",
+            "Nouveau path reçu : %zu points -> %zu retenus",
             total, waypoints_.size());
 
         int user_input = -1;

@@ -15,6 +15,7 @@ setup(
         ('share/' + package_name + '/launch', ['launch/lanceur_3.launch.py']),
         ('share/' + package_name + '/launch', ['launch/lanceur_3_reel.launch.py']),
         ('share/' + package_name + '/launch', ['launch/launceur_3_reel_cartographer.launch.py']),
+        ('share/' + package_name + '/launch', ['launch/lanceur_aruco_sim.launch.py']),
     ],
     install_requires=['setuptools'],
     zip_safe=True,

@@ -4,22 +4,23 @@ Released under the Apache 2 License.
 http://gazebosim.org
 
 
-(1769022810 8227435) [Msg] Waiting for master.
-(1769022810 99940274) [Msg] Connected to gazebo master @ http://127.0.0.1:11345
-(1769022810 99973733) [Msg] Publicized address: 192.168.1.103
-(1769022810 128133507) Loaded .ini file from: "/home/fatah/.gazebo/gui.ini"
-(1769022810 634188919) [Wrn] [GuiIface.cc:120] QStandardPaths: XDG_RUNTIME_DIR not set, defaulting to '/tmp/runtime-fatah'
-(1769022811 332255544) [Err] [InsertModelWidget.cc:403] Missing model.config for model "/home/fatah/simulation_ws/install/turtlebot3_manipulation_gazebo/share/turtlebot3_manipulation_gazebo/../ament_index"
-(1769022811 332318604) model.config file is missing in directory["/home/fatah/simulation_ws/install/turtlebot3_manipulation_gazebo/share/turtlebot3_manipulation_gazebo/../ament_index"]
-(1769022811 332348133) [Err] [InsertModelWidget.cc:403] Missing model.config for model "/home/fatah/simulation_ws/install/turtlebot3_manipulation_gazebo/share/turtlebot3_manipulation_gazebo/../colcon-core"
-(1769022811 332387969) model.config file is missing in directory["/home/fatah/simulation_ws/install/turtlebot3_manipulation_gazebo/share/turtlebot3_manipulation_gazebo/../colcon-core"]
-(1769022811 332418702) [Err] [InsertModelWidget.cc:403] Missing model.config for model "/home/fatah/simulation_ws/install/turtlebot3_manipulation_gazebo/share/turtlebot3_manipulation_gazebo/../turtlebot3_manipulation_gazebo"
-(1769022811 332476042) model.config file is missing in directory["/home/fatah/simulation_ws/install/turtlebot3_manipulation_gazebo/share/turtlebot3_manipulation_gazebo/../turtlebot3_manipulation_gazebo"]
-(1769022811 332634878) [Err] [InsertModelWidget.cc:403] Missing model.config for model "/home/fatah/simulation_ws/install/turtlebot3_manipulation_gazebo/share/turtlebot3_manipulation_gazebo/models/turtlebot3_home_service_challenge"
-(1769022811 332675143) model.config file is missing in directory["/home/fatah/simulation_ws/install/turtlebot3_manipulation_gazebo/share/turtlebot3_manipulation_gazebo/models/turtlebot3_home_service_challenge"]
-(1769022811 332901545) [Err] [InsertModelWidget.cc:403] Missing model.config for model "/home/fatah/simulation_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo/models/turtlebot3_autorace_2020"
-(1769022811 332941902) model.config file is missing in directory["/home/fatah/simulation_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo/models/turtlebot3_autorace_2020"]
-(1769022812 86325341) [Wrn] [Event.cc:61] Warning: Deleting a connection right after creation. Make sure to save the ConnectionPtr from a Connect call
-(1769022812 601494336) No spacenav daemon found. Spacenav functionality is disabled
-(1769022812 830145550) Loaded GUI plugin[libgazebo_ros_eol_gui.so]
-(1769023056 531757764) [Wrn] [Event.cc:61] Warning: Deleting a connection right after creation. Make sure to save the ConnectionPtr from a Connect call
+(1770425188 403944939) [Msg] Waiting for master.
+(1770425188 405850015) Failed to create connection to remote host[localhost:11345]
+(1770425189 410233376) [Msg] Connected to gazebo master @ http://127.0.0.1:11345
+(1770425189 410329819) [Msg] Publicized address: 192.168.1.103
+(1770425189 410742724) Loaded .ini file from: "/home/fatah/.gazebo/gui.ini"
+(1770425189 587360509) [Wrn] [GuiIface.cc:120] QStandardPaths: XDG_RUNTIME_DIR not set, defaulting to '/tmp/runtime-fatah'
+(1770425189 657100217) [Err] [InsertModelWidget.cc:403] Missing model.config for model "/home/fatah/simulation_ws/install/turtlebot3_manipulation_gazebo/share/turtlebot3_manipulation_gazebo/../ament_index"
+(1770425189 657137854) model.config file is missing in directory["/home/fatah/simulation_ws/install/turtlebot3_manipulation_gazebo/share/turtlebot3_manipulation_gazebo/../ament_index"]
+(1770425189 657162201) [Err] [InsertModelWidget.cc:403] Missing model.config for model "/home/fatah/simulation_ws/install/turtlebot3_manipulation_gazebo/share/turtlebot3_manipulation_gazebo/../colcon-core"
+(1770425189 657189503) model.config file is missing in directory["/home/fatah/simulation_ws/install/turtlebot3_manipulation_gazebo/share/turtlebot3_manipulation_gazebo/../colcon-core"]
+(1770425189 657211525) [Err] [InsertModelWidget.cc:403] Missing model.config for model "/home/fatah/simulation_ws/install/turtlebot3_manipulation_gazebo/share/turtlebot3_manipulation_gazebo/../turtlebot3_manipulation_gazebo"
+(1770425189 657240336) model.config file is missing in directory["/home/fatah/simulation_ws/install/turtlebot3_manipulation_gazebo/share/turtlebot3_manipulation_gazebo/../turtlebot3_manipulation_gazebo"]
+(1770425189 657324449) [Err] [InsertModelWidget.cc:403] Missing model.config for model "/home/fatah/simulation_ws/install/turtlebot3_manipulation_gazebo/share/turtlebot3_manipulation_gazebo/models/turtlebot3_home_service_challenge"
+(1770425189 657354823) model.config file is missing in directory["/home/fatah/simulation_ws/install/turtlebot3_manipulation_gazebo/share/turtlebot3_manipulation_gazebo/models/turtlebot3_home_service_challenge"]
+(1770425189 657492160) [Err] [InsertModelWidget.cc:403] Missing model.config for model "/home/fatah/simulation_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo/models/turtlebot3_autorace_2020"
+(1770425189 657522198) model.config file is missing in directory["/home/fatah/simulation_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo/models/turtlebot3_autorace_2020"]
+(1770425190 211348129) [Wrn] [Event.cc:61] Warning: Deleting a connection right after creation. Make sure to save the ConnectionPtr from a Connect call
+(1770425190 753241705) No spacenav daemon found. Spacenav functionality is disabled
+(1770425190 916182177) Loaded GUI plugin[libgazebo_ros_eol_gui.so]
+(1770425287 270832883) [Wrn] [Event.cc:61] Warning: Deleting a connection right after creation. Make sure to save the ConnectionPtr from a Connect call
