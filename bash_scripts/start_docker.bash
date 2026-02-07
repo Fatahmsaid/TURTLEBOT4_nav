@@ -7,6 +7,9 @@ docker run -it --rm \
 --volume="$XAUTHORITY:/dot.Xauthority" \
 --volume="./shared:/home/$(id -un):rw" \
 --volume="/dev/input:/dev/input:rw" \
+--device=/dev/video0 \
+--device=/dev/video1 \
+--group-add video \
 --privileged=true \
 --net="host" \
 --name="turtlebot4" \

@@ -1,8 +1,0 @@
-source;share/raliement_points/hook/cmake_prefix_path.ps1
-source;share/raliement_points/hook/cmake_prefix_path.dsv
-source;share/raliement_points/hook/cmake_prefix_path.sh
-source;share/raliement_points/local_setup.bash
-source;share/raliement_points/local_setup.dsv
-source;share/raliement_points/local_setup.ps1
-source;share/raliement_points/local_setup.sh
-source;share/raliement_points/local_setup.zsh

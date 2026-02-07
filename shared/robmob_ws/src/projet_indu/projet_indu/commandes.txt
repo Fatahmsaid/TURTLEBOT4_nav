@@ -1,0 +1,184 @@
+Commandes :  # Changer avec l'adresse IP adéquate
+
+
+ping 192.168.56.2   UR3e
+
+
+ros2 launch ur_robot_driver ur_control.launch.py launch_rviz:=true ur_type:=ur3e robot_ip:=192.168.56.2 
+ros2 launch ur_moveit_config ur_moveit.launch.py ur_type:=ur3e robot_ip:=192.168.56.2 use_fake_hardware:=false
+ros2 service call /servo_node/start_servo std_srvs/srv/Trigger
+
+
+ping 192.168.56.101      UR3
+
+
+ros2 launch ur_robot_driver ur_control.launch.py launch_rviz:=true ur_type:=ur3 robot_ip:=192.168.56.101
+ros2 launch ur_moveit_config ur_moveit.launch.py ur_type:=ur3 robot_ip:=192.168.56.101 use_fake_hardware:=false
+ros2 service call /servo_node/start_servo std_srvs/srv/Trigger
+
+
+ne pas laisser son ordi sans surveillance
+
+
+
+ros2 launch ur_robot_driver ur_control.launch.py launch_rviz:=true ur_type:=ur3e use_fake_hardware:=true robot_ip:=dummy
+ros2 launch ur_moveit_config ur_moveit.launch.py ur_type:=ur3e use_fake_hardware:=true robot_ip:=dummy
+
+
+ros2 launch ur_robot_driver ur_control.launch.py launch_rviz:=true ur_type:=ur3e use_fake_hardware:=true robot_ip:=dummy > /dev/null 2>&1
+ros2 launch ur_moveit_config ur_moveit.launch.py ur_type:=ur3e use_fake_hardware:=true robot_ip:=dummy > /dev/null 2>&1
+
+
+
+
+
+ros2 launch realsense2_camera rs_launch.py
+ros2 launch realsense2_camera rs_launch_get_params_from_yaml.py
+ros2 run realsense2_camera realsense2_camera_node
+ros2 run realsense2_camera realsense2_camera_node --ros-args -p enable_color:=false -p spatial_filter.enable:=true -p temporal_filter.enable:=true
+
+
+ros2 run projet_indu detecteur_aruco_profondeur_publisher
+
+
+
+
+
+
+
+
+ros2 control list_controllers
+ros2 control switch_controllers --deactivate scaled_joint_trajectory_controller --activate forward_position_controller
+
+ros2 control switch_controllers --deactivate scaled_joint_trajectory_controller --activate joint_trajectory_controller
+
+ros2 control switch_controllers --deactivate joint_trajectory_controller --activate forward_position_controller
+ros2 control switch_controllers --deactivate forward_position_controller --activate joint_trajectory_controller
+
+
+
+// Départ_position 1
+ros2 topic pub /joint_trajectory_controller/joint_trajectory trajectory_msgs/msg/JointTrajectory "joint_names: ['shoulder_pan_joint','shoulder_lift_joint', 'elbow_joint', 'wrist_1_joint', 'wrist_2_joint', 'wrist_3_joint'] 
+points: [{positions: [-1.57, -1.57, -1.57, 0.0, 1.57, 0.0], time_from_start: {sec: 9, nanosec: 0}}]" --once
+
+// Départ_position 2
+ros2 topic pub /joint_trajectory_controller/joint_trajectory trajectory_msgs/msg/JointTrajectory "joint_names: ['shoulder_pan_joint','shoulder_lift_joint', 'elbow_joint', 'wrist_1_joint', 'wrist_2_joint', 'wrist_3_joint'] 
+points: [{positions: [0.0, -1.57, -1.57, 0.0, 1.57, 0.0], time_from_start: {sec: 15, nanosec: 0}}]" --once
+
+// Départ_position 3
+ros2 topic pub /joint_trajectory_controller/joint_trajectory trajectory_msgs/msg/JointTrajectory "joint_names: ['shoulder_pan_joint','shoulder_lift_joint', 'elbow_joint', 'wrist_1_joint', 'wrist_2_joint', 'wrist_3_joint'] 
+points: [{positions: [1.57, -1.57, -1.57, 0.0, 1.57, 0.0], time_from_start: {sec: 15, nanosec: 0}}]" --once
+
+// Départ_position 4
+ros2 topic pub /joint_trajectory_controller/joint_trajectory trajectory_msgs/msg/JointTrajectory "joint_names: ['shoulder_pan_joint','shoulder_lift_joint', 'elbow_joint', 'wrist_1_joint', 'wrist_2_joint', 'wrist_3_joint'] 
+points: [{positions: [3.14, -1.57, -1.57, 0.0, 1.57, 0.0], time_from_start: {sec: 15, nanosec: 0}}]" --once
+
+
+// Home_position
+ros2 topic pub /joint_trajectory_controller/joint_trajectory trajectory_msgs/msg/JointTrajectory "joint_names: ['shoulder_pan_joint','shoulder_lift_joint', 'elbow_joint', 'wrist_1_joint', 'wrist_2_joint', 'wrist_3_joint'] 
+points: [{positions: [0.0, -1.57, 0.0, -1.57, 0.0, 0.0], time_from_start: {sec: 15, nanosec: 0}}]" --once
+
+
+
+
+// Départ_position en boucle
+
+for i in {1..5}; do
+  ros2 topic pub /joint_trajectory_controller/joint_trajectory trajectory_msgs/msg/JointTrajectory "{joint_names: ['shoulder_pan_joint', 'shoulder_lift_joint', 'elbow_joint', 'wrist_1_joint', 'wrist_2_joint', 'wrist_3_joint'], points: [{positions: [0.0, -1.57, -1.57, 0.0, 1.57, 0.0], time_from_start: {sec: 15, nanosec: 0}}]}" --once
+  sleep 1
+done
+
+
+// Départ_position en vitesse
+
+ros2 topic pub /joint_trajectory_controller/joint_trajectory trajectory_msgs/msg/JointTrajectory \
+"joint_names: ['shoulder_pan_joint', 'shoulder_lift_joint', 'elbow_joint', 'wrist_1_joint', 'wrist_2_joint', 'wrist_3_joint'] 
+points:
+  - positions: [-1.57, -1.57, -1.57, 0.0, 1.57, 0.0]
+    velocities: [0.3, 0.3, 0.3, 0.3, 0.3, 0.3]
+    time_from_start: {sec: 5, nanosec: 0}" --once
+
+
+
+
+
+
+// Départ_position
+
+ros2 topic pub /forward_position_controller/commands std_msgs/msg/Float64MultiArray "data: 
+- -1.57
+- -1.57
+- -1.57
+- 0.0
+- 1.57
+- 0.0"
+
+
+
+// Home_position
+
+ros2 topic pub /forward_position_controller/commands std_msgs/msg/Float64MultiArray "data:
+- 0.0
+- -1.57
+- 0.0
+- -1.57
+- 0.0
+- 0.0"
+
+
+
+// Ça marche (commande en acticulaire)
+ros2 topic pub /forward_velocity_controller/commands std_msgs/msg/Float64MultiArray "data:
+- 0.1
+- 0.1
+- 0.0
+- 0.0
+- 0.0
+- 0.0"
+
+
+
+
+
+
+
+
+ros2 action send_goal -f /MoveXYZ ros2_data/action/MoveXYZ "{positionx: 0.4,positiony: -0.1, positionz:0.3, speed: 0.5}"
+
+
+
+
+// Installation : 
+
+sudo apt update
+sudo apt install ros-humble-ur-robot-driver
+
+sudo apt install ros-humble-ur-moveit-config
+
+
+sudo apt install ros-humble-joint-state-publisher-gui ros-humble-ros2-control
+
+
+
+https://github.com/IntelRealSense/realsense-ros/blob/ros2-master/README.md#installation-on-ubuntu
+====> Suivre les 3 steps de : "Installation on ubuntu"
+
+
+// pour lire les commandes clavier en C++
+sudo apt update
+sudo apt install libncurses5-dev libncursesw5-dev
+
+g++ -o space_hello space_hello.cpp -lncurses
+./space_hello
+
+
+
+Faut rendre l'executable executable avec chmod +x
+cp ~/Bureau/robot_tank.desktop ~/.local/share/applications/
+
+
+
+
+
+
+

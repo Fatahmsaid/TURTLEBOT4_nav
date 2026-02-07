@@ -1,0 +1,6 @@
+source;share/projet_indu/hook/pythonpath.ps1
+source;share/projet_indu/hook/pythonpath.dsv
+source;share/projet_indu/hook/pythonpath.sh
+source;share/projet_indu/hook/ament_prefix_path.ps1
+source;share/projet_indu/hook/ament_prefix_path.dsv
+source;share/projet_indu/hook/ament_prefix_path.sh

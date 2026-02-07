@@ -12,6 +12,7 @@ launch/lanceur_1.launch.py
 launch/lanceur_2.launch.py
 launch/lanceur_3.launch.py
 launch/lanceur_3_reel.launch.py
+launch/lanceur_aruco_sim.launch.py
 launch/launceur_3_reel_cartographer.launch.py
 launcher/__init__.py
 resource/launcher

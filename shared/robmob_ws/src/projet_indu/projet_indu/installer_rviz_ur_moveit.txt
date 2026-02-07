@@ -1,0 +1,41 @@
+sudo apt update && sudo apt upgrade -y
+
+
+sudo apt install -y \
+    python3-colcon-common-extensions \
+    ros-humble-joint-state-publisher \
+    ros-humble-joint-state-publisher-gui \
+    ros-humble-robot-state-publisher \
+    ros-humble-rviz2 \
+    ros-humble-moveit \
+    ros-humble-moveit-resources-panda-moveit-config
+
+
+
+
+    cd ~/ros2_ws/src
+    git clone -b humble https://github.com/UniversalRobots/Universal_Robots_ROS2_Driver.git
+    git clone -b humble https://github.com/ros-industrial/ur_msgs.git
+    git clone -b humble https://github.com/ros-industrial/universal_robot.git
+
+    
+    cd ~/ros2_ws
+rosdep update
+rosdep install --from-paths src --ignore-src -r -y
+
+
+colcon build --cmake-args -DCMAKE_BUILD_TYPE=Release
+source install/setup.bash
+
+
+sudo apt install -y \
+    ros-humble-moveit-core \
+    ros-humble-moveit-ros-planning \
+    ros-humble-moveit-ros-move-group \
+    ros-humble-moveit-ros-visualization \
+    ros-humble-moveit-ros-manipulation \
+    ros-humble-moveit-ros-perception
+
+
+    source ~/ros2_ws/install/setup.bash
+

@@ -1019,3 +1019,164 @@ source install/setup.bash
 clear
 terminator
 exit
+source install/setup.bash 
+ros2 run turtlebot3_teleop teleop_keyboard
+ros2 topic list
+ros2 topic list /cmd_vel
+ros2 topic echo /cmd_vel
+ros topic list
+ros2 topic list
+ros2 topic echo /cmd_vel
+ros2 topic echo /cmd_vel --qos-reliability reliable
+echo $ROS_DOMAIN_ID
+echo $ROS_LOCALHOST_ONLY
+ros2 topic echo /cmd_vel
+ros2 topic echo /cmd_vel --qos-reliability reliable
+ros2 topic ecinfo cmd_vel
+ros2 topic ecinfo /cmd_vel
+ros2 topic info /cmd_vel
+ros2 topic echo /cmd_vel --qos-reliability reliable
+ros2 topic c info /cmd_vel
+ros2 topic info /cmd_vel
+rqtgraph
+rqt_graph
+ros2 topic info /cmd_vel
+ros2 topic echo /cmd_vel
+ros2 topic info /cmd_vel
+ros2 topic echo /cmd_vel --qos-reliability reliable
+clear
+ros2 topic echo /cmd_vel --qos-reliability reliable
+source install/setup.bash 
+ros2 launch launcher lanceur_2.launch.py 
+ros2 topic pub /cmd_vel geometry_msgs/msg/Twist --rate 10 "{linear: {x: 0.1}, angular: {z: 0.0}}"
+ros2 topic pub /cmd_vel geometry_msgs/msg/Twist --rate 10 '{"linear": {"x": 0.1}, "angular": {"z": 0.0}}'
+ros2 topic pub /cmd_vel geometry_msgs/msg/Twist '{"linear": {"x": 0.1}, "angular": {"z": 0.0}}'
+ros2 topic echo /cmd_vel
+ros2 topic list
+ros2 topic pub /cmd_vel_bridge geometry_msgs/msg/Twist '{"linear": {"x": 0.1}, "angular": {"z": 0.0}}'
+ros2 topic pub /cmd_vel_beometry_msgs/msg/Twist '{"linear": {"x": 0.1}, "angular": {"z": 0.0}}'
+ros2 topic pub /cmd_vel geometry_msgs/msg/Twist '{"linear": {"x": 0.1}, "angular": {"z": 0.0}}'
+ros2 topic pub /cmd_vel geometry_msgs/msg/Twist '{"linear": {"x": 0.1}0 "angular": {"z": 0.0}}'
+ros2 topic pub /cmd_vel geometry_msgs/msg/Twist '{"linear": {"x": 0.0} "angular": {"z": 0.0}}'
+ros2 topic pub /cmd_vel geometry_msgs/msg/Twist '{"linear": {"x": 0.0}, "angular": {"z": 0.0}}'
+echo $ROS_DOMAIN_ID
+souce install/setup.bash 
+source install/setup.bash 
+ros2 launch launcher lanceur_2.launch.py 
+cd robmob_ws/
+source install/setup.bash 
+ros2 launch launcher lanceur_2.launch.py
+terminator
+cd
+cd ros2_ws/
+source install/setup.bash 
+cd
+echo RMW_IMPLEMENTATION
+echo $RMW_IMPLEMENTATION
+ros2 doctor --report
+echo $ROS_DOMAIN_ID
+cd robmob_ws/
+terminator 
+exirt
+exit
+ros2 run projet_indu camera_publisher 
+source install/setup.bash 
+ros2 run projet_indu camera_publisher 
+cd robmob_ws/
+colcon build --packages-select projet_indu
+source install/setup.bash 
+terminator 
+rm -rf build install log
+colcon build --packages-select projet_indu
+source install/setup.bash 
+terminator 
+numpy
+python3 -c "import numpy; print(numpy.__version__)"
+pip show numpy
+python3 -c "import numpy; print(numpy.__version__)"
+pip uninstall -y numpy
+sudo pip uninstall -y numpy
+docker exec -it -u root turtlebot4 bash
+docker exec -it -user root turtlebot4 bash
+exit
+docker exec -it --user root turtlebot4 bash
+python3 -m pip install --user "numpy<2"
+python3 -c "import numpy; print(numpy.__version__)"
+cd robmob_ws/
+source install/setup.bash 
+ros2 run projet_indu camera_publisher 
+exit
+python3 -c "import numpy; print(numpy.__version__)"
+ls -l /dev/video*
+exit
+source install/setup.bash 
+cd robmob_ws/
+source install/setup.bash 
+ros2 run projet_indu camera_publisher 
+ls -l /dev/video*
+chmod 666 /dev/video0 /dev/video1
+sudo chmod 666 /dev/video0 /dev/video1
+exit
+source install/setup.bash
+source install/setup.bash
+source install/setup.bash
+source install/setup.bash
+source install/setup.bash 
+ros2 launch launcher lanceur_2.launch.py
+ros2 run projet_indu image_aruco 
+ros2 topic list
+ros2 run projet_indu camera_publisher 
+ros2 launch launcher lanceur_2.launch.py 
+ros2 run projet_indu camera_publisher 
+ros2 run projet_indu image_aruco 
+ros2 run projet_indu camera_publisher 
+ros2 run projet_indu image_aruco 
+ros2 run projet_indu camera_publisher 
+ros2 run projet_indu image_aruco 
+ros2 run projet_indu camera_publisher 
+ros2 run projet_indu image_aruco 
+ros2 launch launcher lanceur_2.launch.py 
+ros2 run projet_indu camera_publisher 
+ros2 run projet_indu teleop_aruco 
+ros2 launch launcher lanceur_aruco_sim.launch.py 
+ros2 topic list
+ros2 topic echo /joy
+ros2 topic echo /cmd_vel --qos-reliability reliable
+ros2 topic echo /joy --qos-reliability reliable
+ros2 run joy joy_node --ros-args -p device:=/dev/input/js1
+cd robmob_ws/
+source install/setup.bash 
+ros2 run projet_indu camera_publisher 
+terminator 
+colcon build --executor sequential
+source install/setup.bash 
+terminator 
+colcon build --packages-select projet_indu
+source install/setup.bash 
+ros2 run projet_indu image_aruco 
+terminator
+colcon build --packages-select projet_indu
+source install/setup.bash 
+terminator
+colcon build --packages-select projet_indu
+source install/setup.bash 
+terminator
+colcon build --packages-select projet_indu
+source install/setup.bash 
+terminator
+colcon build --packages-select projet_indu
+source install/setup.bash 
+terminator
+colcon build --packages-select projet_indu
+source install/setup.bash 
+terminator
+colcon build --packages-select projet_indu
+source install/setup.bash 
+terminator
+colcon build --packages-select projet_indu
+colcon build --packages-select launcher
+source install/setup.bash 
+terminator
+ros2 run joy joy_node --ros-args -p device:=/dev/input/js1
+terminator 
+exit
