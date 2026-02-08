@@ -1180,3 +1180,35 @@ terminator
 ros2 run joy joy_node --ros-args -p device:=/dev/input/js1
 terminator 
 exit
+ros2 launch launcher lanceur_3.launch.py 
+find . -type d -name "turtlebot3_cartographer"
+cd robmob_ws/
+colcon build --executor-sequential
+source /opt/ros/humble/setup.bash 
+colcon build --executor-sequential
+colcon build --executor sequential
+souce install/setup.bash 
+source install/setup.bash 
+terminator 
+find . -type d -name "turtlebot3_cartographer"
+exit
+cd robmob_ws/
+ros2 launch launcher lanceur_3.launch.py 
+cd ..
+cd simulation_ws/
+colcon build --packages-select turtlebot3_cartographer
+source install/setup.bash 
+cd ..
+cd robmob_ws/
+source install/setup.bash 
+ros2 launch launcher lanceur_3.launch.py 
+cd ..
+cd simulation_ws/
+colcon build --packages-select turtlebot3_cartographer
+source install/setup.bash 
+cd ..
+cd robmob_ws/
+source install/setup.bash 
+colcon build --packages-select turtlebot3_cartographer
+ros2 launch launcher lanceur_3.launch.py 
+exit

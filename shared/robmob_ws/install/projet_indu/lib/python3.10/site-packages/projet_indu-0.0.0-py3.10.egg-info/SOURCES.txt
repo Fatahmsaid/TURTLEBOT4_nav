@@ -10,13 +10,9 @@ setup.py
 ../../build/projet_indu/projet_indu.egg-info/zip-safe
 projet_indu/__init__.py
 projet_indu/camera_publisher.py
-projet_indu/contour_bride_profondeur.py
-projet_indu/contour_hough.py
 projet_indu/generateur_aruco.py
 projet_indu/image_aruco.py
 projet_indu/interface_graphique.py
-projet_indu/realsense_parametres.py
-projet_indu/resultat_test.py
 projet_indu/teleop_aruco.py
 projet_indu/ur3e_control.py
 projet_indu/ur3e_home_position.py

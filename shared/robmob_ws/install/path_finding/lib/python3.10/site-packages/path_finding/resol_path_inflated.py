@@ -73,7 +73,7 @@ class ResolPath(Node):
         # Remplir le buffer ci-dessus
         self.tf_listener = TransformListener(self.tf_buffer, self)
 
-
+        self.initial_inflation_done: bool = False
 
 
 
@@ -103,6 +103,20 @@ class ResolPath(Node):
         self.map_info = msg.info
         self.raw_map = np.array(msg.data).reshape(msg.info.height, msg.info.width)
 
+####################################################################################
+        if not self.initial_inflation_done:
+            self.map = self.inflate_map(self.raw_map)
+            self.initial_inflation_done = True
+
+            inflated_msg = OccupancyGrid()
+            inflated_msg.header.frame_id = "map"
+            inflated_msg.header.stamp = self.get_clock().now().to_msg()
+            inflated_msg.info = self.map_info
+            inflated_msg.data = self.map.flatten().tolist()
+
+            self.inflated_obstacles.publish(inflated_msg)
+            self.get_logger().info("Inflation initiale de la carte effectuée")
+#################
         
 
 
@@ -323,12 +337,12 @@ class ResolPath(Node):
           #  return
             
         if not self.is_free(*goal):
-        	gx: int = goal[0]
-        	gy: int = goal[1]
-        	cell_value: int = int(self.map[gy][gx])
+            gx: int = goal[0]
+            gy: int = goal[1]
+            cell_value: int = int(self.map[gy][gx])
         	
-        	self.get_logger().warning(f"Goal invalide ou occupé: {goal} | valeur cellule = {cell_value}")
-        	return
+            self.get_logger().warning(f"Goal invalide ou occupé: {goal} | valeur cellule = {cell_value}")
+            return
 
         self.get_logger().info(f"Start (map) : {start}")
         self.get_logger().info(f"Goal  (map) : {goal}")

@@ -1,7 +1,5 @@
 [console_scripts]
 camera_publisher = projet_indu.camera_publisher:main
-contour_bride_profondeur = projet_indu.contour_bride_profondeur:main
-contour_hough = projet_indu.contour_hough:main
 image_aruco = projet_indu.image_aruco:main
 teleop_aruco = projet_indu.teleop_aruco:main
 ur3e_control = projet_indu.ur3e_control:main

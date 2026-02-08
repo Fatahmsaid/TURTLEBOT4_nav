@@ -1,8 +1,8 @@
-Last Config Dir: /home/fatah/.rviz2
+Last Config Dir: /home/fatah/simulation_ws/install/turtlebot3_cartographer/share/turtlebot3_cartographer/rviz
 Last Image Dir: ""
 Recent Configs:
-  - /home/fatah/.rviz2/default.rviz
   - /home/fatah/simulation_ws/install/turtlebot3_cartographer/share/turtlebot3_cartographer/rviz/tb3_cartographer.rviz
+  - /home/fatah/.rviz2/default.rviz
   - /opt/ros/humble/share/turtlebot4_viz/rviz/robot.rviz
   - /home/fatah/robmob_ws/slam_toolbox_rviz_config.rviz
   - /home/fatah/robmob_ws/src/slam_setup_tutorial/rviz/slam_toolbox_rviz_config.rviz
