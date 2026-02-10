@@ -9,8 +9,10 @@ setup.py
 ../../build/my_teleop_joy/my_teleop_joy.egg-info/top_level.txt
 ../../build/my_teleop_joy/my_teleop_joy.egg-info/zip-safe
 my_teleop_joy/__init__.py
+my_teleop_joy/my_teleop_joy_lifecycle_node.py
 my_teleop_joy/my_teleop_joy_node.py
 my_teleop_joy/start_point_return.py
+my_teleop_joy/teleop_bot3_lifecycle_node.py
 my_teleop_joy/teleop_bot3_node.py
 resource/my_teleop_joy
 test/test_copyright.py

@@ -23,6 +23,13 @@ from tf2_ros import Buffer, TransformListener
 from tf2_geometry_msgs import PoseStamped
 
 
+from rclpy.qos import QoSProfile, QoSDurabilityPolicy, QoSReliabilityPolicy
+
+qos = QoSProfile(depth=1)
+qos.durability = QoSDurabilityPolicy.TRANSIENT_LOCAL
+qos.reliability = QoSReliabilityPolicy.RELIABLE
+
+
 
 
 class ResolPath(Node):
@@ -47,7 +54,9 @@ class ResolPath(Node):
         self.path_pub = self.create_publisher(Path,'/a_star_path',10)
 
         # Publication de la carte avec obstacles agrandis
-        self.inflated_obstacles = self.create_publisher(OccupancyGrid,'/inflated_obstacles',10) # pareil ici, faut mettre à 1 
+        #self.inflated_obstacles = self.create_publisher(OccupancyGrid,'/inflated_obstacles',10) # pareil ici, faut mettre à 1 
+
+        self.inflated_obstacles = self.create_publisher(OccupancyGrid,'/inflated_obstacles',qos)
 
 
 
@@ -60,7 +69,8 @@ class ResolPath(Node):
         self.path_computed = False      # Pour éviter de recalculer en boucle
 
 
-        self.robot_radius = 0.25     # m (robot + marge)
+        #self.robot_radius = 0.3     # m (robot + marge)
+        self.robot_radius = 0.25    # m (robot + marge)
 
         self.seuil = 65
 
@@ -422,16 +432,16 @@ if __name__ == '__main__':
 # slam-toolbox -> /map (OccupancyGrid) -> A* node (+ augmentation des obstacles) -> /a_star_path (nav_msgs/Path) -> RViz
 
 # Données importantes : 
-# resolution        → taille cellule (m/cellule)
-# width / height    → taille grille
-# origin.position   → origine carte (monde)
-# data[]            → valeurs (-1 : inconnu, 0 : libre, 100 : obstacle)
+# resolution        -> taille cellule (m/cellule)
+# width / height    -> taille grille
+# origin.position   -> origine carte (monde)
+# data[]            -> valeurs (-1 : inconnu, 0 : libre, 100 : obstacle)
 
 
 
 
 
-# x. Afficher chemin sur rviz : Add → Path, Topic : /a_star_path, Color : rouge, Line width : 0.05
+# x. Afficher chemin sur rviz : Add -> Path, Topic : /a_star_path, Color : rouge, Line width : 0.05
 
 # y. Fournir start / goal via RViz  : Cliquer deux points dans RViz (Pose Estimate + Goal), Créer deux topics /start /goal ==
 # à creuser

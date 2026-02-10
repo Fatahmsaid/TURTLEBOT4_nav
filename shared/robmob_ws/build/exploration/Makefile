@@ -210,6 +210,56 @@ exploration_node/fast:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/exploration_node.dir/build.make CMakeFiles/exploration_node.dir/build
 .PHONY : exploration_node/fast
 
+#=============================================================================
+# Target rules for targets named dynamic_exploration_node
+
+# Build rule for target.
+dynamic_exploration_node: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 dynamic_exploration_node
+.PHONY : dynamic_exploration_node
+
+# fast build rule for target.
+dynamic_exploration_node/fast:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/dynamic_exploration_node.dir/build.make CMakeFiles/dynamic_exploration_node.dir/build
+.PHONY : dynamic_exploration_node/fast
+
+#=============================================================================
+# Target rules for targets named scan_detect
+
+# Build rule for target.
+scan_detect: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 scan_detect
+.PHONY : scan_detect
+
+# fast build rule for target.
+scan_detect/fast:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/scan_detect.dir/build.make CMakeFiles/scan_detect.dir/build
+.PHONY : scan_detect/fast
+
+src/dynamic_exploration_node.o: src/dynamic_exploration_node.cpp.o
+.PHONY : src/dynamic_exploration_node.o
+
+# target to build an object file
+src/dynamic_exploration_node.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/dynamic_exploration_node.dir/build.make CMakeFiles/dynamic_exploration_node.dir/src/dynamic_exploration_node.cpp.o
+.PHONY : src/dynamic_exploration_node.cpp.o
+
+src/dynamic_exploration_node.i: src/dynamic_exploration_node.cpp.i
+.PHONY : src/dynamic_exploration_node.i
+
+# target to preprocess a source file
+src/dynamic_exploration_node.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/dynamic_exploration_node.dir/build.make CMakeFiles/dynamic_exploration_node.dir/src/dynamic_exploration_node.cpp.i
+.PHONY : src/dynamic_exploration_node.cpp.i
+
+src/dynamic_exploration_node.s: src/dynamic_exploration_node.cpp.s
+.PHONY : src/dynamic_exploration_node.s
+
+# target to generate assembly for a file
+src/dynamic_exploration_node.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/dynamic_exploration_node.dir/build.make CMakeFiles/dynamic_exploration_node.dir/src/dynamic_exploration_node.cpp.s
+.PHONY : src/dynamic_exploration_node.cpp.s
+
 src/exploration_node.o: src/exploration_node.cpp.o
 .PHONY : src/exploration_node.o
 
@@ -234,6 +284,30 @@ src/exploration_node.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/exploration_node.dir/build.make CMakeFiles/exploration_node.dir/src/exploration_node.cpp.s
 .PHONY : src/exploration_node.cpp.s
 
+src/scan_detection.o: src/scan_detection.cpp.o
+.PHONY : src/scan_detection.o
+
+# target to build an object file
+src/scan_detection.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/scan_detect.dir/build.make CMakeFiles/scan_detect.dir/src/scan_detection.cpp.o
+.PHONY : src/scan_detection.cpp.o
+
+src/scan_detection.i: src/scan_detection.cpp.i
+.PHONY : src/scan_detection.i
+
+# target to preprocess a source file
+src/scan_detection.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/scan_detect.dir/build.make CMakeFiles/scan_detect.dir/src/scan_detection.cpp.i
+.PHONY : src/scan_detection.cpp.i
+
+src/scan_detection.s: src/scan_detection.cpp.s
+.PHONY : src/scan_detection.s
+
+# target to generate assembly for a file
+src/scan_detection.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/scan_detect.dir/build.make CMakeFiles/scan_detect.dir/src/scan_detection.cpp.s
+.PHONY : src/scan_detection.cpp.s
+
 # Help Target
 help:
 	@echo "The following are some of the valid targets for this Makefile:"
@@ -249,10 +323,18 @@ help:
 	@echo "... test"
 	@echo "... exploration_uninstall"
 	@echo "... uninstall"
+	@echo "... dynamic_exploration_node"
 	@echo "... exploration_node"
+	@echo "... scan_detect"
+	@echo "... src/dynamic_exploration_node.o"
+	@echo "... src/dynamic_exploration_node.i"
+	@echo "... src/dynamic_exploration_node.s"
 	@echo "... src/exploration_node.o"
 	@echo "... src/exploration_node.i"
 	@echo "... src/exploration_node.s"
+	@echo "... src/scan_detection.o"
+	@echo "... src/scan_detection.i"
+	@echo "... src/scan_detection.s"
 .PHONY : help
 
 

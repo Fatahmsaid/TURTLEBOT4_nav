@@ -1212,3 +1212,526 @@ source install/setup.bash
 colcon build --packages-select turtlebot3_cartographer
 ros2 launch launcher lanceur_3.launch.py 
 exit
+cd robmob_ws/
+ros2 launch launcher lancuer_2
+source install/setup.bash 
+ros2 launch launcher lancuer_2.launch.py
+ros2 launch launcher lanceur_2.launch.py -
+ros2 launch launcher lanceur_2.launch.py
+ros2 launch launcher lanceur_3.launch.py
+ros2 topic list
+ros2 topic echo /initialpose 
+ros2 topic echo /scan
+clear
+ros2 topic info /scan
+ros2 interface show sensor_msgs/msg/LaserScan
+ros2 interface proto sensor_msgs/msg/LaserScan
+ros2 interface show sensor_msgs/msg/LaserScan
+ros2 topic list
+terminator 
+cd robmob_ws/
+colcon build --executor sequential
+source install/setup.bash 
+terminator 
+colcon build --packaeges-select navigation
+colcon build --packages-select navigation
+cd src/
+cd navigation/
+ls
+cd src/
+ls
+cd 
+cd robmob_ws/
+colcon build --packages-select navigation
+source install/setup.bash 
+colcon build --packages-select navigation
+colcon build --packages-select exploration
+cd ~/robmob_ws
+rm -rf build install log
+colcon build --packages-select exploration
+colcon build --executor sequential
+source install/setup.bash 
+exit
+ros_turtle
+ros_daemon_restart
+clear
+ros2 run projet_indu image_aruco 
+ros2 topic echo /initialpose 
+ros2 topic ecinfo initialpose 
+ros2 topic ecinfo /initialpose 
+ros2 topic info /initialpose 
+ros2 topic info /jot
+ros2 topic info /joy
+ros2 node list
+ros2 lifecycle deactivate /teleop_twist_joy_node
+ros2 lifecycle list
+ros2 lifecycle nodes
+ros2 lifecycle get /teleop_twist_joy_node
+pkill -f /teleop_twist_joy_node
+pkill -f "/teleop_twist_joy_node"
+ros2 node list
+ps aux | grep /teleop_twist_joy_node
+kill -9 971
+kill -9 4032
+kill -9 2304
+kill 971
+ps aux | grep /teleop_twist_joy_node
+kill -9 973
+ps aux | grep /teleop_twist_joy_node
+ps aux | grep /joy_linux_node
+kill -9 986
+kill  986
+ps aux | grep /joy_linux_node
+kill 988
+pgrep -f /teleop_twist_joy_node
+clear
+ros2 run projet_indu image_aruco 
+ros_turtle
+ros_daemon_restart
+ros2 run projet_indu teleop_aruco 
+ssh ubuntu@192.168.42.50
+ros2 run projet_indu teleop_aruco 
+ros_turtle
+ros_daemon_restart
+clear
+ros2 run teleop_twist_keyboard teleop_twist_keyboard
+clear
+ros2 run projet_indu camera_publisher 
+ros2 topic list -
+ros2 topic list
+ros2 echo /battery_state
+ros2 topic echo /battery_state
+ros2 topic list
+ros2 node list | grep joy
+clear
+ros2 run projet_indu camera_publisher 
+source install/setup.bash 
+clear
+ros_daemon_restart
+ros_turtle
+ros_daemon_restart
+clear
+ros2 launch turtlebot4_navigation slam.launch.py
+ros_daemon_restart
+ros_turtle
+ros_daemon_restart
+clear
+ros2 launch turtlebot4_viz view_robot.launch.py
+cd robmob_ws/
+source install/setup.bash 
+terminator 
+ros_turtle
+ros_daemon_restart
+terminator 
+exit
+ros_turtle
+ros_daemon_restart
+clear
+ros_turtle
+ros_daemon_restart
+clear
+ros2 topic list
+ros2 topic info /scan
+ros_turtle
+ros_daemon_restart
+cmear
+clear
+ros2 topic info /closest_obstacle
+ros2 topic echo /closest_obstacle
+ros_turtle
+ros_daemon_restart
+ros2 topic list
+clear
+ros2 run exploration scan_detect 
+source install/setup.bash 
+clear
+ros2 run my_teleop_joy my_teleop_joy_lifecycle_node 
+colcon build --packages-select my_teleop_joy
+source install/setup.bash 
+ros2 run my_teleop_joy my_teleop_joy_lifecycle_node 
+colcon build --packages-select my_teleop_joy
+source install/setup.bash 
+ros2 run my_teleop_joy my_teleop_joy_lifecycle_node 
+source install/setup.bash 
+clear
+ros2 lifecycle get /my_teleop_joy_lifecycle
+ros2 lifecycle set /my_teleop_joy_lifecycle configure
+ros2 lifecycle set /my_teleop_joy_lifecycle activate
+/my_teleop_joy_liflifecycle
+ros_turtle
+ros_daemon_restart
+clear
+ros_turtle
+ros_daemon_restart
+clear
+ros2 topic list
+clear
+ros2 run exploration exploration_node 
+clear
+ros2 run turtlesim turtlesim_node
+clear
+ros2 lifecycle get /teleop_bot3_lifecycle_node
+ros2 lifecycle set /teleop_bot3_lifecycle_node
+ros2 lifecycle set /teleop_bot3_lifecycle_node configure
+ros2 lifecycle set /teleop_bot3_lifecycle_node activate
+ros2 lifecycle get /teleop_bot3_lifecycle_node
+ros2 lifecycle set /teleop_bot3_lifecycle_node configure
+ros2 lifecycle get /teleop_bot3_lifecycle_node
+ros2 lifecycle set /teleop_bot3_lifecycle_node activate
+ros2 lifecycle get /teleop_bot3_lifecycle_node
+clear
+ros_turtle
+ros_daemon_restart
+clear
+ros2 topic lsit
+ros2 topic list
+ros2 run navigation raliement_points
+clear
+ros2 run joy joy_node --ros-args -p device:=/dev/input/js1
+clear
+ros2 run my_teleop_joy teleop_bot3_lifecycle_node 
+clear
+ros_turtle
+ros_daemon_restart
+ros2 launch turtlebot4_viz view_robot.launch.py
+ros2 launch turtlebot3_cartographer cartographer.launch.py use_sim_time:=False use_rvie:=True
+ros2 launch turtlebot3_cartographer cartographer.launch.py use_sim_time:=True  use_rvie:=True
+ros2 launch turtlebot3_cartographer cartographer.launch.py use_rvie:=True
+ros2 launch turtlebot3_cartographer cartographer.launch.py use_sim_time:=True  use_rvie:=True
+source install/setup.bash
+ros2 lifecycle get /my_teleop_joy_lifecycle_node
+source install/setup.bash
+ros2 lifecycle set /my_teleop_joy_lifecycle_node activate
+ros2 lifecycle set /my_teleop_joy_lifecycle_node configure
+ros2 lifecycle set /my_teleop_joy_lifecycle_node activate
+source install/setup.bash
+ros2 lifecycle get /my_teleop_joy_lifecycle_node
+ros2 lifecycle set /my_teleop_joy_lifecycle configure
+ros2 lifecycle set /my_teleop_joy_lifecycle_node configure
+ros2 lifecycle get /my_teleop_joy_lifecycle_node
+ros2 lifecycle set /my_teleop_joy_lifecycle_node activate
+ros2 lifecycle get /my_teleop_joy_lifecycle_node
+ros2 lifecycle set /my_teleop_joy_lifecycle_node activate
+ros2 lifecycle set /my_teleop_joy_lifecycle_node configure
+ros2 lifecycle set /my_teleop_joy_lifecycle_node activate
+ros2 lifecycle set /my_teleop_joy_lifecycle_node configure
+ros2 lifecycle set /my_teleop_joy_lifecycle_node activate
+ros2 lifecycle get /my_teleop_joy_lifecycle_node
+ros2 lifecycle set /my_teleop_joy_lifecycle_node configure
+ros2 lifecycle get /my_teleop_joy_lifecycle_node
+ros2 lifecycle set /my_teleop_joy_lifecycle_node activate
+ros2 lifecycle get /my_teleop_joy_lifecycle_node
+source install/setup.bash 
+ros2 lifecycle get /my_teleop_joy_lifecycle_node
+ros2 lifecycle set /my_teleop_joy_lifecycle_node configure
+ros2 lifecycle get /my_teleop_joy_lifecycle_node
+ros2 lifecycle set /my_teleop_joy_lifecycle_node activate
+ros2 lifecycle set /my_teleop_joy_lifecycle_node configure
+ros2 lifecycle set /my_teleop_joy_lifecycle_node activate
+ros2 topic list
+ros2 lifecycle set /my_teleop_joy_lifecycle_node configure
+ros2 topic list
+ros2 lifecycle set /my_teleop_joy_lifecycle_node configure
+ros2 lifecycle set /my_teleop_joy_lifecycle_node activate
+clear
+ros2 run joy joy_node --ros-args -p device:=/dev/input/js1
+clear
+ros_turtle
+ros_daemon_restart
+ros2 topic list
+clear
+ros2 run path_finding resol_path_inflated 
+clear
+ros2 topic list
+ros2 echo /battery_state
+ros2 topic echo /battery_state
+colcon build --packages-select my_teleop_joy
+source install/setup.bv
+source install/setup.bash 
+ros2 run my_teleop_joy my_teleop_joy_lifecycle_node 
+source install/setup.bv
+colcon build --packages-select my_teleop_joy
+source install/setup.bv
+source install/setup.bash 
+ros2 run my_teleop_joy my_teleop_joy_lifecycle_node 
+source install/setup.bv
+colcon build --packages-select my_teleop_joy
+source install/setup.bv
+source install/setup.bash
+ros2 run my_teleop_joy my_teleop_joy_lifecycle_node 
+colcon build --packages-select my_teleop_joy
+source install/setup.bash
+ros2 run my_teleop_joy my_teleop_joy_lifecycle_node 
+colcon build --packages-select my_teleop_joy
+source install/setup.bash
+ros2 run my_teleop_joy my_teleop_joy_lifecycle_node 
+colcon build --packages-select my_teleop_joy
+source install/setup.bash
+ros2 run my_teleop_joy my_teleop_joy_lifecycle_node 
+colcon build --packages-select my_teleop_joy
+source install/setup.bash
+clear
+ros2 launch launcher launceur_2.launch.py 
+ros2 launch launcher lanceur_2.launch.py 
+clear
+ros_turtle
+ros_daemon_restart
+ros2 launch turtlebot4_navigation slam.launch.py
+ros_turtle
+ros_daemon_restart
+ros2 topic list
+ros2 topic type /oakd/rgb/preview/image_raw
+ros2 topic list
+ros2 run path_finding resol_path_inflated 
+ros_turtle
+ros_daemon_restart
+ros_turtle
+ros_daemon_restart
+source install/setup.bash 
+ros2 run projet_indu camera_publisher 
+ros2 run exploration exploration_node 
+colcon build --packages-select exploration
+source install/setup.bash 
+ros2 run exploration exploration_node 
+colcon build --packages-select exploration
+source install/setup.bash 
+ros2 run exploration exploration_node ros_turtle
+ros_daemon_restart
+ros_turtle
+ros_daemon_restart
+colcon build --âckages select projet_indu
+colcon build --packages select projet_indu
+colcon build --packages-select projet_indu
+source install/setup.bash 
+ros2 run projet_indu image_aruco 
+colcon build --packages-select projet_indu
+source install/setup.bash 
+ros2 run projet_indu image_aruco 
+ros2 run teleop_twist_keyboard teleop_twist_keyboard
+ros_turtle
+ros_daemon_restart
+ros2 run teleop_twist_keyboard teleop_twist_keyboard
+ros_turtle
+ros_daemon_restart
+ros2 topic list
+ros2 topic echo /battery_state 
+ros2 topic list
+ros2 launch turtlebot4_navigation slam.launch.py
+ros_turtle
+ros_daemon_restart
+ros2 launch turtlebot4_navigation slam.launch.py
+ros_turtle
+ros_daemon_restart
+ros2 run teleop_twist_keyboard teleop_twist_keyboard
+ros2 run navigation raliement_points
+ros_turtle
+ros_daemon_restart
+ros_turtle
+ros_daemon_restart
+ros2 launch turtlebot4_viz view_robot.launch.py
+ros_turtle
+ros2 launch turtlebot4_viz view_robot.launch.py0
+ros2 launch turtlebot4_viz view_robot.launch.py
+ros_turtle
+ros_daemon_restart
+ros2 launch turtlebot4_viz view_robot.launch.py
+ros_turtle
+ros_daemon_restart
+ros2 run my_teleop_joy teleop_bot3_
+ros2 run my_teleop_joy teleop_bot3_node 
+ros_turtle
+ros_daemon_restart
+ros2 run joy joy_node --ros-args -p device:=/dev/input/js1
+clear
+ros2 run navigation raliement_points
+colcon build --packages-select navigation
+source install/setup.bash 
+ros_turtle
+ros_daemon_restart
+ros2 run exploration exploration_node 
+ros_turtle
+ros_daemon_restart
+ros2 run joy joy_node --ros-args -p device:=/dev/input/js1
+ros_turtle
+ros_daemon_restart
+ros2 run teleop_twist_keyboard teleop_twist_keyboard
+ros2 topic list
+ros2 launch turtlebot4_navigation slam.launch.py
+ros2 topic list
+ros2 topic echo /battery_state 
+ros_turtle
+ros_daemon_restart
+ros2 run my_teleop_joy teleop_bot3_node 
+ros2 run path_finding resol_path_inflated 
+ros_turtle
+ros_daemon_restart
+ros2 launch turtlebot4_viz view_robot.launch.py
+clear
+ros_turtle
+ros_daemon_restart
+ros2 run my_teleop_joy teleop_bot3_node 
+ros_daemon_restart
+ros2 topic list
+ros_turtle
+ros_daemon_restart
+clear
+ros_turtle
+ros_daemon_restart
+clear
+ros2 run exploration exploration_node 
+ros_turtle
+ros_daemon_restart
+clear
+ros2 run navigation raliement_points
+ros_turtle
+ros_daemon_restart
+ros2 run joy joy_node --ros-args -p device:=/dev/input/js1
+ros_turtle
+ros_daemon_restart
+ros2 launch turtlebot4_viz view_robot.launch.py
+ros2 run joy joy_node --ros-args -p device:=/dev/input/js1
+ros_turtle
+ros_daemon_restart
+clear
+ros2 run path_finding resol_path_inflated
+ros_turtle
+ros_daemon_restart
+ros2 launch turtlebot4_navigation slam.launch.py
+ros_turtle
+ros_daemon_restart
+ros_turtle
+ros_daemon_restar
+ros_daemon_restart
+ros_turtle
+ros_daemon_restart
+ros_turtle
+ros_daemon_restart
+ros_turtle
+ros_daemon_restart
+ros_turtle
+ros_daemon_restart
+ros_turtle
+ros_daemon_restart
+ros2_turtle
+ros_turtle
+ros_daemon_restart
+ros_turtle
+ros_daemon_restart
+clear
+ros2 run exploration exploration_node 
+ros_turtle
+ros_daemon_restart
+ssh ubuntu@192.168.42.50
+ros_turtle
+ros_daemon_restart
+cleaf
+clear
+ros_turtle
+ros_daemon_restart
+clear
+ros2 launch turtlebot4_viz view_robot.launch.py
+ros_turtle
+ros_daemon_restart
+clear
+ros2 run navigation raliement_points
+ros_turtle
+ros_daemon_restart
+clear
+ros_turtle
+ros_daemon_restart
+clear
+ros2 run path_finding resol_path_inflated 
+ros_turtle
+ros_daemon_restart
+clear
+ros2 launch turtlebot4_navigation slam.launch.py
+ros_turtle
+ros_daemon_restart
+clear
+ros2 run exploration exploration_node 
+ros_turtle
+ros_daemon_restart
+ros2 launch lanceur_2.launch.py
+source install/setup.bash 
+ros2 launch lanceur_2.launch.py
+ros2 launch launcher lanceur_2.launch.py
+colcon build --packages-select launcher
+source install/setup.bash 
+ros2 launch launcher lanceur_2.launch.py
+ros_turtle
+ros_daemon_restart
+ros_turtle
+ros_daemon_restart
+ros_turtle
+ros_daemon_restart
+celar
+clear
+ros2 run navigation raliement_points
+ros_turtle
+ros_daemon_restart
+clear
+ros2 run path_finding resol_path_inflated 
+ros_turtle
+ros_daemon_restart
+ros2 launch turtlebot4_viz view_robot.launch.py
+ros_turtle
+ros_daemon_restart
+ros2 launch turtlebot4_navigation slam.launch.py
+ros2 run exploration exploration_node 
+ros2 run navigation raliement_points
+ros2 run path_finding resol_path_inflated 
+source install/setup.bash 
+ros2 launch launcher lanceur_2.launch.py 
+ros2 run navigation raliement_points
+colcon build --packages-select navigation
+source install/setup.bash 
+colcon build --packages-select navigation
+ros2 run navigation raliement_points
+colcon build --packages-select navigation
+source install/setup.bash 
+colcon build --packages-select navigation
+ros2 run navigation raliement_points
+colcon build --packages-select navigation
+source install/setup.bash 
+ros2 run navigation raliement_points
+ros2 run navigation raliement_points_autonome
+colcon build --packages-select navigation
+source install/setup.bash 
+colcon build --packages-select navigation
+source install/setup.bash 
+ros2 run navigation raliement_points_autonome
+ros2 run path_finding resol_path_inflated 
+rviz2
+clear
+ros2 run my_teleop_joy start_point_return_node 
+ros2 run exploration exploration_node 
+colcon build --packages-select exploration
+source install/setup.bash 
+ros2 run exploration exploration_node 
+colcon build --packages-select exploration
+source install/setup.bash 
+ros2 run exploration exploration_node 
+colcon build --packages-select exploration
+source install/setup.bash 
+ros2 run exploration exploration_node 
+colcon build --packages-select exploration
+ros2 run exploration exploration_node 
+colcon build --packages-select exploration
+source install/setup.bash 
+ros2 run exploration exploration_node 
+colcon build --packages-select exploration
+source install/setup.bash 
+ros2 run exploration exploration_node 
+colcon build --packages-select exploration
+source install/setup.bash 
+ros2 run exploration exploration_node 
+colcon build --packages-select exploration
+source install/setup.bash 
+ros2 run exploration exploration_node 
+ros2 run exploration dynamic_exploration_node 
+source install/setup.bash 
+ros2 launch launcher lanceur_2.launch.py 
+ros2 run joy joy_node --ros-args -p device:=/dev/input/js1
+ros2 run my_teleop_joy teleop_bot3_node 
+ros2 run exploration scan_detect 
+ros2 topic echo /closest_obstacle

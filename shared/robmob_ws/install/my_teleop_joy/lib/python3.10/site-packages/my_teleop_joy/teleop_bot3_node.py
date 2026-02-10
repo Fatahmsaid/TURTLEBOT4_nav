@@ -31,10 +31,11 @@ def main():
     rclpy.shutdown()
 
 
+
 # lancer les noeuds dans le diao
 # on utulise cartographer mais peut etre se renseigner sur slam_toolbox
 # ros2 run joy joy_node --ros-args -p device:=/dev/input/js1
-
+# ros2 topic echo /joy --qos-reliability reliable
 
 # docker exec -it -u root turtlebot4 bash
 

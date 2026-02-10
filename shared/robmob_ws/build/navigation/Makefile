@@ -210,6 +210,19 @@ raliement_points/fast:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/raliement_points.dir/build.make CMakeFiles/raliement_points.dir/build
 .PHONY : raliement_points/fast
 
+#=============================================================================
+# Target rules for targets named raliement_points_autonome
+
+# Build rule for target.
+raliement_points_autonome: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 raliement_points_autonome
+.PHONY : raliement_points_autonome
+
+# fast build rule for target.
+raliement_points_autonome/fast:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/raliement_points_autonome.dir/build.make CMakeFiles/raliement_points_autonome.dir/build
+.PHONY : raliement_points_autonome/fast
+
 src/raliement_points.o: src/raliement_points.cpp.o
 .PHONY : src/raliement_points.o
 
@@ -234,6 +247,30 @@ src/raliement_points.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/raliement_points.dir/build.make CMakeFiles/raliement_points.dir/src/raliement_points.cpp.s
 .PHONY : src/raliement_points.cpp.s
 
+src/raliement_points_autonome.o: src/raliement_points_autonome.cpp.o
+.PHONY : src/raliement_points_autonome.o
+
+# target to build an object file
+src/raliement_points_autonome.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/raliement_points_autonome.dir/build.make CMakeFiles/raliement_points_autonome.dir/src/raliement_points_autonome.cpp.o
+.PHONY : src/raliement_points_autonome.cpp.o
+
+src/raliement_points_autonome.i: src/raliement_points_autonome.cpp.i
+.PHONY : src/raliement_points_autonome.i
+
+# target to preprocess a source file
+src/raliement_points_autonome.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/raliement_points_autonome.dir/build.make CMakeFiles/raliement_points_autonome.dir/src/raliement_points_autonome.cpp.i
+.PHONY : src/raliement_points_autonome.cpp.i
+
+src/raliement_points_autonome.s: src/raliement_points_autonome.cpp.s
+.PHONY : src/raliement_points_autonome.s
+
+# target to generate assembly for a file
+src/raliement_points_autonome.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/raliement_points_autonome.dir/build.make CMakeFiles/raliement_points_autonome.dir/src/raliement_points_autonome.cpp.s
+.PHONY : src/raliement_points_autonome.cpp.s
+
 # Help Target
 help:
 	@echo "The following are some of the valid targets for this Makefile:"
@@ -250,9 +287,13 @@ help:
 	@echo "... navigation_uninstall"
 	@echo "... uninstall"
 	@echo "... raliement_points"
+	@echo "... raliement_points_autonome"
 	@echo "... src/raliement_points.o"
 	@echo "... src/raliement_points.i"
 	@echo "... src/raliement_points.s"
+	@echo "... src/raliement_points_autonome.o"
+	@echo "... src/raliement_points_autonome.i"
+	@echo "... src/raliement_points_autonome.s"
 .PHONY : help
 
 

@@ -16,7 +16,7 @@ class JoyTeleop(Node):
         self.deadband_px = 20
 
         self.linear_gain = - 2.0
-        self.angular_gain = 1.5
+        self.angular_gain = - 1.5
 
     def com(self, data):
         twist = Twist()

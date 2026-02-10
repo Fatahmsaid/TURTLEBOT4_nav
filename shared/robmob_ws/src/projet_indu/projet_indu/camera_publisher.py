@@ -14,6 +14,7 @@ class CameraPublisher(Node):
         super().__init__('camera_publisher')
 
         self.publisher_ = self.create_publisher(Image,'/notre_camera',10)
+        #self.publisher_ = self.create_publisher(Image,'/oakd/rgb/preview/image_raw',10)
 
         self.bridge = CvBridge()
 

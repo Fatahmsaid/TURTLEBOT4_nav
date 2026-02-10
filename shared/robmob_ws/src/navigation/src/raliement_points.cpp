@@ -40,10 +40,11 @@ public:
 
 private:
     /* -------------------- PARAMÈTRES -------------------- */
-    double path_percentage_ = 0.4;   // % de points conservés
+    double path_percentage_ = 0.3;   // % de points conservés
     double goal_tolerance_ = 0.05;   // m
     double linear_speed_  = 0.1;    // m/s
-    double kp_ang_        = 1.5;     // gain angulaire
+    double kp_ang_        = 1.2;     // gain angulaire
+    //double kp_ang_        = 0.7;     // gain angulaire
 
     /* -------------------- ÉTAT -------------------- */
     bool path_approved_ = false;
@@ -76,6 +77,18 @@ private:
 
         for (size_t i = 0; i < total; i += step)
             waypoints_.push_back(msg->poses[i]);
+
+
+            // Toujours ajouter le dernier point
+        if (!msg->poses.empty())
+        {
+            if (waypoints_.empty() || waypoints_.back().pose.position.x != msg->poses.back().pose.position.x
+            || waypoints_.back().pose.position.y != msg->poses.back().pose.position.y)
+            {
+            waypoints_.push_back(msg->poses.back());
+            }
+        }
+
 
         RCLCPP_INFO(this->get_logger(),
             "Nouveau path reçu : %zu points -> %zu retenus",

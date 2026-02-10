@@ -149,8 +149,8 @@ ros_turtle() {
 
     #[ -t 0 ] && export ROS_SUPER_CLIENT=True || export ROS_SUPER_CLIENT=False
     export ROS_SUPER_CLIENT=True
-    export ROS_DOMAIN_ID=10
-    export ROS_DISCOVERY_SERVER=192.168.42.10:11811
+    export ROS_DOMAIN_ID=50
+    export ROS_DISCOVERY_SERVER=192.168.42.50:11811
     PS1="(humble turtle) $PS1"
 }
 
