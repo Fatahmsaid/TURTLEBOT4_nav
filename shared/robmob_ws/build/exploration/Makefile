@@ -198,21 +198,6 @@ exploration_uninstall/fast:
 .PHONY : exploration_uninstall/fast
 
 #=============================================================================
-# Target rules for targets named exploration_node
-
-# Build rule for target.
-exploration_node: cmake_check_build_system
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 exploration_node
-.PHONY : exploration_node
-
-# fast build rule for target.
-exploration_node/fast:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/exploration_node.dir/build.make CMakeFiles/exploration_node.dir/build
-.PHONY : exploration_node/fast
-
-<<<<<<< Updated upstream
-=======
-#=============================================================================
 # Target rules for targets named dynamic_exploration_node
 
 # Build rule for target.
@@ -299,30 +284,29 @@ src/dynamic_exploration_node.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/dynamic_exploration_node.dir/build.make CMakeFiles/dynamic_exploration_node.dir/src/dynamic_exploration_node.cpp.s
 .PHONY : src/dynamic_exploration_node.cpp.s
 
->>>>>>> Stashed changes
-src/exploration_node.o: src/exploration_node.cpp.o
-.PHONY : src/exploration_node.o
+src/scan_detection.o: src/scan_detection.cpp.o
+.PHONY : src/scan_detection.o
 
 # target to build an object file
-src/exploration_node.cpp.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/exploration_node.dir/build.make CMakeFiles/exploration_node.dir/src/exploration_node.cpp.o
-.PHONY : src/exploration_node.cpp.o
+src/scan_detection.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/scan_detect.dir/build.make CMakeFiles/scan_detect.dir/src/scan_detection.cpp.o
+.PHONY : src/scan_detection.cpp.o
 
-src/exploration_node.i: src/exploration_node.cpp.i
-.PHONY : src/exploration_node.i
+src/scan_detection.i: src/scan_detection.cpp.i
+.PHONY : src/scan_detection.i
 
 # target to preprocess a source file
-src/exploration_node.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/exploration_node.dir/build.make CMakeFiles/exploration_node.dir/src/exploration_node.cpp.i
-.PHONY : src/exploration_node.cpp.i
+src/scan_detection.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/scan_detect.dir/build.make CMakeFiles/scan_detect.dir/src/scan_detection.cpp.i
+.PHONY : src/scan_detection.cpp.i
 
-src/exploration_node.s: src/exploration_node.cpp.s
-.PHONY : src/exploration_node.s
+src/scan_detection.s: src/scan_detection.cpp.s
+.PHONY : src/scan_detection.s
 
 # target to generate assembly for a file
-src/exploration_node.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/exploration_node.dir/build.make CMakeFiles/exploration_node.dir/src/exploration_node.cpp.s
-.PHONY : src/exploration_node.cpp.s
+src/scan_detection.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/scan_detect.dir/build.make CMakeFiles/scan_detect.dir/src/scan_detection.cpp.s
+.PHONY : src/scan_detection.cpp.s
 
 # Help Target
 help:
@@ -339,12 +323,8 @@ help:
 	@echo "... test"
 	@echo "... exploration_uninstall"
 	@echo "... uninstall"
-<<<<<<< Updated upstream
-	@echo "... exploration_node"
-=======
 	@echo "... dynamic_exploitation_node"
 	@echo "... dynamic_exploration_node"
-	@echo "... exploration_node"
 	@echo "... scan_detect"
 	@echo "... src/dynamic_exploitation_node.o"
 	@echo "... src/dynamic_exploitation_node.i"
@@ -352,10 +332,9 @@ help:
 	@echo "... src/dynamic_exploration_node.o"
 	@echo "... src/dynamic_exploration_node.i"
 	@echo "... src/dynamic_exploration_node.s"
->>>>>>> Stashed changes
-	@echo "... src/exploration_node.o"
-	@echo "... src/exploration_node.i"
-	@echo "... src/exploration_node.s"
+	@echo "... src/scan_detection.o"
+	@echo "... src/scan_detection.i"
+	@echo "... src/scan_detection.s"
 .PHONY : help
 
 

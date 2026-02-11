@@ -13,15 +13,7 @@ class CameraPublisher(Node):
     def __init__(self):
         super().__init__('camera_publisher')
 
-<<<<<<< Updated upstream
-        self.publisher_ = self.create_publisher(
-            Image,
-            '/notre_camera',
-            10
-        )
-=======
         self.publisher_ = self.create_publisher(Image,'/notre_camera',10)
->>>>>>> Stashed changes
 
         self.bridge = CvBridge()
 

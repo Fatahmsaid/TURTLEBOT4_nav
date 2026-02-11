@@ -30,8 +30,6 @@ from tf2_ros import Buffer, TransformListener
 from tf2_geometry_msgs import PoseStamped
 
 
-<<<<<<< Updated upstream
-=======
 from rclpy.qos import QoSProfile, QoSDurabilityPolicy, QoSReliabilityPolicy
 
 
@@ -40,7 +38,6 @@ qos.durability = QoSDurabilityPolicy.TRANSIENT_LOCAL
 qos.reliability = QoSReliabilityPolicy.RELIABLE
 
 
->>>>>>> Stashed changes
 
 
 
@@ -493,7 +490,8 @@ if __name__ == '__main__':
 
 
 
-
+# robot simulé dans gazebo
+# ros2 launch turtlebot3_gazebo turtlebot3_world.launch.py
 
 # Rviz avec Cartographer
 # ros2 launch turtlebot3_cartographer cartographer.launch.py use_sim_time:=True use_rviz:=True

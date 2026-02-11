@@ -1,6 +1,7 @@
 /home/fatah/robmob_ws/build/navigation/CMakeFiles/uninstall.dir
 /home/fatah/robmob_ws/build/navigation/CMakeFiles/navigation_uninstall.dir
 /home/fatah/robmob_ws/build/navigation/CMakeFiles/raliement_points.dir
+/home/fatah/robmob_ws/build/navigation/CMakeFiles/raliement_points_autonome.dir
 /home/fatah/robmob_ws/build/navigation/CMakeFiles/test.dir
 /home/fatah/robmob_ws/build/navigation/CMakeFiles/edit_cache.dir
 /home/fatah/robmob_ws/build/navigation/CMakeFiles/rebuild_cache.dir

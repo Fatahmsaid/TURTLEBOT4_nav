@@ -331,6 +331,13 @@ private:
     }
 
     RCLCPP_INFO(this->get_logger(), "Exploration terminée ");
+
+
+    timer_->cancel();
+    rclcpp::shutdown();
+    return;
+
+
 }
 
 

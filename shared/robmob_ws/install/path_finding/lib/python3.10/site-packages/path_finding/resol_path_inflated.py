@@ -30,8 +30,6 @@ from tf2_ros import Buffer, TransformListener
 from tf2_geometry_msgs import PoseStamped
 
 
-<<<<<<< Updated upstream
-=======
 from rclpy.qos import QoSProfile, QoSDurabilityPolicy, QoSReliabilityPolicy
 
 
@@ -40,7 +38,6 @@ qos.durability = QoSDurabilityPolicy.TRANSIENT_LOCAL
 qos.reliability = QoSReliabilityPolicy.RELIABLE
 
 
->>>>>>> Stashed changes
 
 
 

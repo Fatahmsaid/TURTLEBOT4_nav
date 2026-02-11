@@ -27,8 +27,6 @@ setup(
             'resol_path = my_teleop_joy.resol_path:main',
             'resol_path_inflated = path_finding.resol_path_inflated:main',
             'resol_path_inflated_partial = path_finding.resol_path_inflated_partial:main',
-            'map_values_node = my_teleop_joy.map_values_node:main',
-            'test_counter = path_finding.test_counter:main'
         ],
     },
 )

@@ -64,6 +64,7 @@ CMAKE_BINARY_DIR = /home/fatah/robmob_ws/build/navigation
 
 # The main recursive "all" target.
 all: CMakeFiles/raliement_points.dir/all
+all: CMakeFiles/raliement_points_autonome.dir/all
 .PHONY : all
 
 # The main recursive "preinstall" target.
@@ -74,6 +75,7 @@ preinstall:
 clean: CMakeFiles/uninstall.dir/clean
 clean: CMakeFiles/navigation_uninstall.dir/clean
 clean: CMakeFiles/raliement_points.dir/clean
+clean: CMakeFiles/raliement_points_autonome.dir/clean
 .PHONY : clean
 
 #=============================================================================
@@ -153,6 +155,32 @@ raliement_points: CMakeFiles/raliement_points.dir/rule
 CMakeFiles/raliement_points.dir/clean:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/raliement_points.dir/build.make CMakeFiles/raliement_points.dir/clean
 .PHONY : CMakeFiles/raliement_points.dir/clean
+
+#=============================================================================
+# Target rules for target CMakeFiles/raliement_points_autonome.dir
+
+# All Build rule for target.
+CMakeFiles/raliement_points_autonome.dir/all:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/raliement_points_autonome.dir/build.make CMakeFiles/raliement_points_autonome.dir/depend
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/raliement_points_autonome.dir/build.make CMakeFiles/raliement_points_autonome.dir/build
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/home/fatah/robmob_ws/build/navigation/CMakeFiles --progress-num=3,4 "Built target raliement_points_autonome"
+.PHONY : CMakeFiles/raliement_points_autonome.dir/all
+
+# Build rule for subdir invocation for target.
+CMakeFiles/raliement_points_autonome.dir/rule: cmake_check_build_system
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/fatah/robmob_ws/build/navigation/CMakeFiles 2
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 CMakeFiles/raliement_points_autonome.dir/all
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/fatah/robmob_ws/build/navigation/CMakeFiles 0
+.PHONY : CMakeFiles/raliement_points_autonome.dir/rule
+
+# Convenience name for target.
+raliement_points_autonome: CMakeFiles/raliement_points_autonome.dir/rule
+.PHONY : raliement_points_autonome
+
+# clean rule for target.
+CMakeFiles/raliement_points_autonome.dir/clean:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/raliement_points_autonome.dir/build.make CMakeFiles/raliement_points_autonome.dir/clean
+.PHONY : CMakeFiles/raliement_points_autonome.dir/clean
 
 #=============================================================================
 # Special targets to cleanup operation of make.

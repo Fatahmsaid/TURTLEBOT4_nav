@@ -1,0 +1,97 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-b306c92b92302751875e.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4
+					]
+				}
+			],
+			"name" : "",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "exploration",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "dynamic_exploitation_node::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-dynamic_exploitation_node-28c7fc7e0961783308e4.json",
+					"name" : "dynamic_exploitation_node",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "dynamic_exploration_node::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-dynamic_exploration_node-8d85bd1cbf9225e5f8f5.json",
+					"name" : "dynamic_exploration_node",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "exploration_uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-exploration_uninstall-29862466e9efea1ac0d2.json",
+					"name" : "exploration_uninstall",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "scan_detect::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-scan_detect-52caa9a680fc9540fbb1.json",
+					"name" : "scan_detect",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uninstall-2cede336b7f6184c3e2b.json",
+					"name" : "uninstall",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/fatah/robmob_ws/build/exploration",
+		"source" : "/home/fatah/robmob_ws/src/exploration"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 3
+	}
+}

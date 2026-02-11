@@ -1,10 +1,6 @@
-/home/fatah/robmob_ws/install/exploration/lib/exploration/exploration_node
-<<<<<<< Updated upstream
-=======
 /home/fatah/robmob_ws/install/exploration/lib/exploration/dynamic_exploration_node
 /home/fatah/robmob_ws/install/exploration/lib/exploration/dynamic_exploitation_node
 /home/fatah/robmob_ws/install/exploration/lib/exploration/scan_detect
->>>>>>> Stashed changes
 /home/fatah/robmob_ws/install/exploration/share/ament_index/resource_index/package_run_dependencies/exploration
 /home/fatah/robmob_ws/install/exploration/share/ament_index/resource_index/parent_prefix_path/exploration
 /home/fatah/robmob_ws/install/exploration/share/exploration/environment/ament_prefix_path.sh

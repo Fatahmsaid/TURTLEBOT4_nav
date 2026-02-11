@@ -4,6 +4,7 @@
 /home/fatah/robmob_ws/install/projet_indu/lib/python3.10/site-packages/projet_indu/camera_publisher.py
 /home/fatah/robmob_ws/install/projet_indu/lib/python3.10/site-packages/projet_indu/generateur_aruco.py
 /home/fatah/robmob_ws/install/projet_indu/lib/python3.10/site-packages/projet_indu/ur3e_control.py
+/home/fatah/robmob_ws/install/projet_indu/lib/python3.10/site-packages/projet_indu/interface_graphique.py
 /home/fatah/robmob_ws/install/projet_indu/lib/python3.10/site-packages/projet_indu/image_aruco.py
 /home/fatah/robmob_ws/install/projet_indu/lib/python3.10/site-packages/projet_indu/__init__.py
 /home/fatah/robmob_ws/install/projet_indu/lib/python3.10/site-packages/projet_indu/__pycache__/teleop_aruco.cpython-310.pyc
@@ -12,6 +13,7 @@
 /home/fatah/robmob_ws/install/projet_indu/lib/python3.10/site-packages/projet_indu/__pycache__/camera_publisher.cpython-310.pyc
 /home/fatah/robmob_ws/install/projet_indu/lib/python3.10/site-packages/projet_indu/__pycache__/generateur_aruco.cpython-310.pyc
 /home/fatah/robmob_ws/install/projet_indu/lib/python3.10/site-packages/projet_indu/__pycache__/ur3e_control.cpython-310.pyc
+/home/fatah/robmob_ws/install/projet_indu/lib/python3.10/site-packages/projet_indu/__pycache__/interface_graphique.cpython-310.pyc
 /home/fatah/robmob_ws/install/projet_indu/lib/python3.10/site-packages/projet_indu/__pycache__/image_aruco.cpython-310.pyc
 /home/fatah/robmob_ws/install/projet_indu/lib/python3.10/site-packages/projet_indu/__pycache__/__init__.cpython-310.pyc
 /home/fatah/robmob_ws/install/projet_indu/share/ament_index/resource_index/packages/projet_indu
