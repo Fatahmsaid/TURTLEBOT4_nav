@@ -1,17 +1,9 @@
-/home/fatah/robmob_ws/install/path_finding/lib/python3.10/site-packages/path_finding/map_values_node.py
-/home/fatah/robmob_ws/install/path_finding/lib/python3.10/site-packages/path_finding/load_map.launch.py
-/home/fatah/robmob_ws/install/path_finding/lib/python3.10/site-packages/path_finding/resol_pathv-1.py
+/home/fatah/robmob_ws/install/path_finding/lib/python3.10/site-packages/path_finding/resol_path_inflated_partial.py
 /home/fatah/robmob_ws/install/path_finding/lib/python3.10/site-packages/path_finding/resol_path.py
-/home/fatah/robmob_ws/install/path_finding/lib/python3.10/site-packages/path_finding/test_counter.py
-/home/fatah/robmob_ws/install/path_finding/lib/python3.10/site-packages/path_finding/test.py
 /home/fatah/robmob_ws/install/path_finding/lib/python3.10/site-packages/path_finding/__init__.py
 /home/fatah/robmob_ws/install/path_finding/lib/python3.10/site-packages/path_finding/resol_path_inflated.py
-/home/fatah/robmob_ws/install/path_finding/lib/python3.10/site-packages/path_finding/__pycache__/map_values_node.cpython-310.pyc
-/home/fatah/robmob_ws/install/path_finding/lib/python3.10/site-packages/path_finding/__pycache__/load_map.launch.cpython-310.pyc
-/home/fatah/robmob_ws/install/path_finding/lib/python3.10/site-packages/path_finding/__pycache__/resol_pathv-1.cpython-310.pyc
+/home/fatah/robmob_ws/install/path_finding/lib/python3.10/site-packages/path_finding/__pycache__/resol_path_inflated_partial.cpython-310.pyc
 /home/fatah/robmob_ws/install/path_finding/lib/python3.10/site-packages/path_finding/__pycache__/resol_path.cpython-310.pyc
-/home/fatah/robmob_ws/install/path_finding/lib/python3.10/site-packages/path_finding/__pycache__/test_counter.cpython-310.pyc
-/home/fatah/robmob_ws/install/path_finding/lib/python3.10/site-packages/path_finding/__pycache__/test.cpython-310.pyc
 /home/fatah/robmob_ws/install/path_finding/lib/python3.10/site-packages/path_finding/__pycache__/__init__.cpython-310.pyc
 /home/fatah/robmob_ws/install/path_finding/lib/python3.10/site-packages/path_finding/__pycache__/resol_path_inflated.cpython-310.pyc
 /home/fatah/robmob_ws/install/path_finding/share/ament_index/resource_index/packages/path_finding
@@ -26,4 +18,5 @@
 /home/fatah/robmob_ws/install/path_finding/lib/path_finding/map_values_node
 /home/fatah/robmob_ws/install/path_finding/lib/path_finding/resol_path
 /home/fatah/robmob_ws/install/path_finding/lib/path_finding/resol_path_inflated
+/home/fatah/robmob_ws/install/path_finding/lib/path_finding/resol_path_inflated_partial
 /home/fatah/robmob_ws/install/path_finding/lib/path_finding/test_counter

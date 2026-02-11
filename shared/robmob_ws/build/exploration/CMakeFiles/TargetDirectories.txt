@@ -1,6 +1,12 @@
 /home/fatah/robmob_ws/build/exploration/CMakeFiles/uninstall.dir
 /home/fatah/robmob_ws/build/exploration/CMakeFiles/exploration_uninstall.dir
 /home/fatah/robmob_ws/build/exploration/CMakeFiles/exploration_node.dir
+<<<<<<< Updated upstream
+=======
+/home/fatah/robmob_ws/build/exploration/CMakeFiles/dynamic_exploration_node.dir
+/home/fatah/robmob_ws/build/exploration/CMakeFiles/dynamic_exploitation_node.dir
+/home/fatah/robmob_ws/build/exploration/CMakeFiles/scan_detect.dir
+>>>>>>> Stashed changes
 /home/fatah/robmob_ws/build/exploration/CMakeFiles/test.dir
 /home/fatah/robmob_ws/build/exploration/CMakeFiles/edit_cache.dir
 /home/fatah/robmob_ws/build/exploration/CMakeFiles/rebuild_cache.dir

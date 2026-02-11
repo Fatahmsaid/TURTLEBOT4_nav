@@ -149,8 +149,13 @@ ros_turtle() {
 
     #[ -t 0 ] && export ROS_SUPER_CLIENT=True || export ROS_SUPER_CLIENT=False
     export ROS_SUPER_CLIENT=True
+<<<<<<< Updated upstream
     export ROS_DOMAIN_ID=10
     export ROS_DISCOVERY_SERVER=192.168.42.10:11811
+=======
+    export ROS_DOMAIN_ID=20
+    export ROS_DISCOVERY_SERVER=192.168.42.20:11811
+>>>>>>> Stashed changes
     PS1="(humble turtle) $PS1"
 }
 

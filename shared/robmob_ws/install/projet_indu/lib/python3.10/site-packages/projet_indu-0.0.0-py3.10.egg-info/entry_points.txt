@@ -2,6 +2,7 @@
 camera_publisher = projet_indu.camera_publisher:main
 image_aruco = projet_indu.image_aruco:main
 teleop_aruco = projet_indu.teleop_aruco:main
+teleop_aruco_bot3 = projet_indu.teleop_aruco_bot3:main
 ur3e_control = projet_indu.ur3e_control:main
 ur3e_home_position = projet_indu.ur3e_home_position:main
 

@@ -30,7 +30,16 @@ class ArucoDetector(Node):
 
 
         # Abonnement au topic de l'image de la caméra, à voir si on peut pas set la cam à une résolution max
+<<<<<<< Updated upstream
         self.image_subscription = self.create_subscription(Image, '/notre_camera', self.listener_callback, 10)
+=======
+        #self.image_subscription = self.create_subscription(Image, '/notre_camera', self.listener_callback, 10)
+        self.image_subscription = self.create_subscription(Image, '/oakd/rgb/preview/image_raw', self.listener_callback, 10)
+
+        # ros2 launch turtlebot4_bringup oakd.launch.py
+        # ssh ubuntu@192.168.42.50
+
+>>>>>>> Stashed changes
         self.get_logger().info("Node started, detecting ArUco markers...")
 
         marker_length = 0.043  # en mètres
@@ -63,6 +72,11 @@ class ArucoDetector(Node):
 
         image_tmp = self.bridge.imgmsg_to_cv2(msg, desired_encoding='bgr8') # image ros en open cv
         image_brut = self.bridge.imgmsg_to_cv2(msg) # image ros en open cv
+
+        height, width, channels = image_tmp.shape
+
+        # Affichage taille image dans le terminal
+        self.get_logger().info(f"Image size: {width} x {height} | Channels: {channels}")
 
         # cv2.imshow("image raw 2",image_brut)
 

@@ -13,11 +13,15 @@ class CameraPublisher(Node):
     def __init__(self):
         super().__init__('camera_publisher')
 
+<<<<<<< Updated upstream
         self.publisher_ = self.create_publisher(
             Image,
             '/notre_camera',
             10
         )
+=======
+        self.publisher_ = self.create_publisher(Image,'/notre_camera',10)
+>>>>>>> Stashed changes
 
         self.bridge = CvBridge()
 
@@ -50,7 +54,7 @@ class CameraPublisher(Node):
         height, width, channels = frame.shape
 
         # Affichage taille image dans le terminal
-        # self.get_logger().info(f"Image size: {width} x {height} | Channels: {channels}")
+        self.get_logger().info(f"Image size: {width} x {height} | Channels: {channels}")
 
         msg = self.bridge.cv2_to_imgmsg(frame, encoding='bgr8')
         msg.header.stamp = self.get_clock().now().to_msg()

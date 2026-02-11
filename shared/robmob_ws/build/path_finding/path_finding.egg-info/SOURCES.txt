@@ -9,13 +9,9 @@ setup.py
 ../../build/path_finding/path_finding.egg-info/top_level.txt
 ../../build/path_finding/path_finding.egg-info/zip-safe
 path_finding/__init__.py
-path_finding/load_map.launch.py
-path_finding/map_values_node.py
 path_finding/resol_path.py
 path_finding/resol_path_inflated.py
-path_finding/resol_pathv-1.py
-path_finding/test.py
-path_finding/test_counter.py
+path_finding/resol_path_inflated_partial.py
 resource/path_finding
 test/test_copyright.py
 test/test_flake8.py

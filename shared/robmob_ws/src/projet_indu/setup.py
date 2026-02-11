@@ -25,6 +25,7 @@ setup(
             "image_aruco = projet_indu.image_aruco:main",
             "camera_publisher = projet_indu.camera_publisher:main",
             "teleop_aruco = projet_indu.teleop_aruco:main",
+            "teleop_aruco_bot3 = projet_indu.teleop_aruco_bot3:main",
 
         ],
     },

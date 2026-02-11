@@ -8,6 +8,13 @@
 #### 
 
 
+from importlib.resources import path
+import queue
+from tracemalloc import start
+from typing import Optional, Tuple
+
+#from pyparsing import deque
+from collections import deque
 import rclpy
 from rclpy.node import Node
 
@@ -21,6 +28,19 @@ from geometry_msgs.msg import PoseStamped
 
 from tf2_ros import Buffer, TransformListener
 from tf2_geometry_msgs import PoseStamped
+
+
+<<<<<<< Updated upstream
+=======
+from rclpy.qos import QoSProfile, QoSDurabilityPolicy, QoSReliabilityPolicy
+
+
+qos = QoSProfile(depth=1)
+qos.durability = QoSDurabilityPolicy.TRANSIENT_LOCAL
+qos.reliability = QoSReliabilityPolicy.RELIABLE
+
+
+>>>>>>> Stashed changes
 
 
 
@@ -48,6 +68,7 @@ class ResolPath(Node):
 
         # Publication de la carte avec obstacles agrandis
         self.inflated_obstacles = self.create_publisher(OccupancyGrid,'/inflated_obstacles',10) # pareil ici, faut mettre à 1 
+
 
 
 
@@ -291,8 +312,60 @@ class ResolPath(Node):
 
 
         return None
+    
+##########################################################################"
+
+    
+    def find_nearest_free(self, start: Tuple[int, int]) -> Optional[Tuple[int, int]]:
+        """
+        Cherche la cellule libre la plus proche avec un BFS
+        """
+        sx: int = start[0]
+        sy: int = start[1]
+
+        # Si déjà libre
+        if self.is_free(sx, sy):
+            return start
+
+        visited = set()
+        queue = deque()
+        queue.append((sx, sy))
+        visited.add((sx, sy))
+
+        # 8 directions
+        neighbors = [
+            (1,0), (-1,0), (0,1), (0,-1),
+            (1,1), (-1,1), (1,-1), (-1,-1)
+        ]
+
+        while queue:
+            x, y = queue.popleft()
+
+            for dx, dy in neighbors:
+                nx: int = x + dx
+                ny: int = y + dy
+
+                if (nx, ny) in visited:
+                    continue
+
+                visited.add((nx, ny))
+
+                if not (0 <= nx < self.map_info.width and 0 <= ny < self.map_info.height):
+                    continue
+
+                # PREMIÈRE cellule libre = solution
+                if self.is_free(nx, ny):
+                    self.get_logger().warn(
+                        f"Start déplacé de {start} vers cellule libre {(nx, ny)}"
+                    )
+                    return (nx, ny)
+
+                queue.append((nx, ny))
+
+        return None
 
 
+##########################################################################"
 
 
 
@@ -321,12 +394,21 @@ class ResolPath(Node):
 
 
         start = self.world_to_map(*self.robot_pose) # l'étoile décompose le tuple
-
-        #start = (start1[0] + 39, start1[1] + 11) # ajustement ***
-
         goal = self.world_to_map(*self.goal_world)
 
 
+##########################################################################"
+        # CORRECTION DU START
+        if not self.is_free(*start):
+            new_start = self.find_nearest_free(start)
+
+            if new_start is None:
+                self.get_logger().error("Impossible de trouver une cellule libre proche du start")
+                return
+
+            start = new_start
+
+######################################################################
 
         # Vérifier que start et goal sont valides et libres
         #if not self.is_free(*start):
@@ -348,6 +430,7 @@ class ResolPath(Node):
         self.get_logger().info(f"Goal  (map) : {goal}")
 
         # Calcul du chemin A*
+        #path_cells = self.astar(start, goal)
         path_cells = self.astar(start, goal)
 
         if path_cells is None:

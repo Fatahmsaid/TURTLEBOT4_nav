@@ -46,7 +46,7 @@ class CameraPublisher(Node):
         height, width, channels = frame.shape
 
         # Affichage taille image dans le terminal
-        # self.get_logger().info(f"Image size: {width} x {height} | Channels: {channels}")
+        self.get_logger().info(f"Image size: {width} x {height} | Channels: {channels}")
 
         msg = self.bridge.cv2_to_imgmsg(frame, encoding='bgr8')
         msg.header.stamp = self.get_clock().now().to_msg()

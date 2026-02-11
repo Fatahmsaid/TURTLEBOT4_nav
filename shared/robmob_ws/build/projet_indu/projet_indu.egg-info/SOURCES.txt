@@ -12,8 +12,8 @@ projet_indu/__init__.py
 projet_indu/camera_publisher.py
 projet_indu/generateur_aruco.py
 projet_indu/image_aruco.py
-projet_indu/interface_graphique.py
 projet_indu/teleop_aruco.py
+projet_indu/teleop_aruco_bot3.py
 projet_indu/ur3e_control.py
 projet_indu/ur3e_home_position.py
 resource/projet_indu
