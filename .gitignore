@@ -1,8 +1,27 @@
-# Ignore the shared directory except .bashrc file
-
-
+# --- ROS 2 / Colcon ---
+build/
+install/
 log/
 
-.vscode/
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.egg-info/
 
-shared/.Xauthority
+# --- Fichiers générés par Docker / Linux dans shared/ ---
+shared/.bash_history
+shared/.cache/
+shared/.config/
+shared/.gazebo/
+shared/.local/
+shared/.rviz2/
+shared/.ssh/
+shared/.ignition/
+shared/.ros/
+
+# --- Archives et fichiers temporaires ---
+*.zip
+*.log
+*.swp
+*~
+.DS_Store
