@@ -1,4 +1,22 @@
-# TURTLEBOT4
+# Exploration-Exploitation SLAM with Dynamic Obstacle Avoidance (TurtleBot 4 - ROS2)
+
+
+# Abstract
+
+this project ...
+
+# Global Architecture
+
+![Gobal architecture](media/global_architecture.png)
+
+# DEMO : Autonomous exploration area and return to intial postion in simu (gazebo)
+
+![Gazebo TurtleBot4](media/in_sim_area_exploration-ezgif.com-video-to-gif-converter.gif)
+
+
+# DEMO : Real Dynamic Obstacle Avoidance
+
+![Gazebo TurtleBot4](media/in_real_dynamic_exploration_and_exploitataion1.mp4)
 
 ## Table des matières
 1. [Description](#description)
