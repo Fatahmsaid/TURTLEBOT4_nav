@@ -102,7 +102,7 @@ This creates `map_name.pgm` and `map_name.yaml` in the current directory.
 
 ![TurtleBot 4 autonomous exploration in simulation](media/in_sim_area_exploration-ezgif.com-video-to-gif-converter.gif)
 
-[Watch the real-world dynamic obstacle avoidance demo](media/in_real_dynamic_exploration_and_exploitataion1.mp4).
+![TurtleBot 4 real-world dynamic obstacle avoidance] (media/in_real_dynamic_exploration_and_exploitataion1.gif)
 
 ## References
 
