@@ -122,17 +122,10 @@ if ! shopt -oq posix; then
   fi
 fi
 
-alias d_melodic-dev="docker exec -it --user $USER melodic-dev zsh"
-alias get_ip="ip address show wlp0s20f3"
-alias d_down="docker-compose down -v"
-alias d_up="docker-compose up -d"
-
-
 ###### CUSTOM SETTINGS ######
 
-
-# xauth : enables lanching GUI apps in host
-xauth merge /dot.Xauthority
+# Merge the host X11 authorization data for GUI applications.
+xauth merge /dot.Xauthority 2>/dev/null
 
 # ROS daemon
 ros_daemon_restart() {
@@ -142,30 +135,26 @@ ros_daemon_restart() {
 
 # ROS turtle
 ros_turtle() {
-    # ROS SOURCE
-    export RMW_IMPLEMENTATION=rmw_fastrtps_cpp
+    export RMW_IMPLEMENTATION="${RMW_IMPLEMENTATION:-rmw_fastrtps_cpp}"
     source /opt/ros/humble/setup.bash
-
-
-    #[ -t 0 ] && export ROS_SUPER_CLIENT=True || export ROS_SUPER_CLIENT=False
     export ROS_SUPER_CLIENT=True
-    export ROS_DOMAIN_ID=10
-    export ROS_DISCOVERY_SERVER=192.168.42.10:11811
+    export ROS_DOMAIN_ID="${ROS_DOMAIN_ID:-10}"
     PS1="(humble turtle) $PS1"
 }
 
-# ROS Distant master
-#export ROS_MASTER_URI=http://192.168.0.200:11311
-# export ROS_IP=192.168.0.100
-
-
 ###### SIMULATION SETTINGS ######
 
-# ROS sourcing
 source /opt/ros/humble/setup.bash
-source "$HOME/simulation_ws/install/local_setup.bash"
-source "$HOME/robmob_ws/install/local_setup.bash"
-source /usr/share/gazebo/setup.bash
+for workspace in simulation_ws robmob_ws; do
+    setup_file="$HOME/$workspace/install/local_setup.bash"
+    if [ -f "$setup_file" ]; then
+        source "$setup_file"
+    fi
+done
+
+if [ -f /usr/share/gazebo/setup.sh ]; then
+    source /usr/share/gazebo/setup.sh
+fi
 
 # Turtlebot3 model for simulation
 export TURTLEBOT3_MODEL=burger

@@ -1,196 +1,110 @@
-# Exploration-Exploitation SLAM with Dynamic Obstacle Avoidance (TurtleBot 4 - ROS2)
+# TurtleBot 4 Autonomous Exploration and Navigation
 
+ROS 2 packages and a Docker-based development environment for SLAM, autonomous exploration, path finding, and dynamic obstacle handling with TurtleBot 4. A TurtleBot 3 Gazebo simulation is also provided for development without the physical robot.
 
-# Abstract
+![System architecture](media/global_architecture.png)
 
-this project ...
+## Project features
 
-# Global Architecture
+- **Mapping and localization** using the TurtleBot 4 navigation stack and SLAM Toolbox.
+- **Exploration and obstacle handling** with custom ROS 2 nodes that use occupancy-grid maps and laser scans.
+- **Path finding and navigation** packages, joystick teleoperation, and launch files for simulation and the real robot.
+- **Simulation demos** using TurtleBot 3 in Gazebo.
 
-![Gobal architecture](media/global_architecture.png)
+The custom ROS 2 packages are in [`shared/robmob_ws/src`](shared/robmob_ws/src). The integrated TurtleBot 4 launch file is `launcher/lanceur_3_reel.launch.py`; the TurtleBot 3 Gazebo launch file is `launcher/lanceur_3.launch.py`.
 
-# DEMO : Autonomous exploration area and return to intial postion in simu (gazebo)
+## Requirements
 
-![Gazebo TurtleBot4](media/in_sim_area_exploration-ezgif.com-video-to-gif-converter.gif)
+- Ubuntu 22.04
+- Docker Engine and the Docker Compose plugin
+- An X11 desktop session to run RViz and Gazebo from the container
 
+## Quick start
 
-# DEMO : Real Dynamic Obstacle Avoidance
+Run these commands from the repository root:
 
-![Gazebo TurtleBot4](media/in_real_dynamic_exploration_and_exploitataion1.mp4)
-
-## Table des matières
-1. [Description](#description)
-2. [Mise en place de l'environnement Docker](#mise-en-place-de-lenvironnement-docker)
-3. [Démarrer le turtlebot4](#démarrer-le-turtlebot4)
-3. [Projet](#projet)
-   1. [Déplacement du robot](#déplacement-du-robot)
-   2. [Génération de la carte](#génération-de-la-carte)
-   3. [Post-traitement de la carte](#post-traitement-de-la-carte)
-
-## Description
-Le projet a pour but d'effectuer un algorithme de SLAM (Simultaneous Localization and Mapping) avec le robot Turtlebot4. 
-Lien vers la documentation du turtlebot4 : https://turtlebot.github.io/turtlebot4-user-manual/
-
-## Mise en place de l'environnement Docker
-Récupérer le dossier dans le gitlab associé : https://gitlabsu.sorbonne-universite.fr/polytech_rob/robots/turtlebot/turtlebot4_env_docker/-/tree/main?ref_type=heads
-Puis lancer les scripts suivants en fonction de ce que vous souhaitez réaliser qui se situent dans le dossier bash_scripts :
-- Installer docker : `install_docker.bash`
-- Installer le docker turtlebot4 : `install_turtlebot4_docker.bash`
-- Lancer le docker turtlebot4 : `start_docker.bash`
-- Ouvirir un nouveau terminal dans le docker : `join_docker.bash`
-- Désinstaller le docker : `uninstall_docker.bash`
-
-Une fois le docker démarrer il faut mettre la bonne adresse IP du robot et le bon domaine ID dans le .bashrc du docker (information à récupérer sur l'étiquette du robot)
-La fonction ros_turtle permet de configurer l'environnement ROS2 pour le turtlebot4 :
 ```bash
-# ROS turtle
-# On peut changer l'ip et le domain dans costum_setup.bash ET dans shared/bash.rc
-ros_turtle() {
-    # ROS SOURCE
-    export RMW_IMPLEMENTATION=rmw_fastrtps_cpp
-    source /opt/ros/humble/setup.bash
+# Build the ROS 2 Humble image and fetch the TurtleBot 3 simulation dependencies
+./bash_scripts/install_turtlebot4_docker.bash
 
-
-    #[ -t 0 ] && export ROS_SUPER_CLIENT=True || export ROS_SUPER_CLIENT=False
-    export ROS_SUPER_CLIENT=True
-    export ROS_DOMAIN_ID= DOMAINE_ID_TURTLEBOT
-    export ROS_DISCOVERY_SERVER=ADRESSE_IP_TURTLEBOT:11811
-    PS1="(humble turtle) $PS1"
-}
-```
-Enfin se connecter au réseau wifi des turtlebot4 :
-```angular2html
-Nom du réseau : Turtlebot_TP_5G
-Mot de passe : turtlebotTP
-```
-   
-## Démarrer le turtlebot4
-1. Allumer le Turtlebot4 en le plaçant sur le socle de recharge et attendre le bruit de fin de démarrage.
-2. L'accès ssh se fait via la commande suivante:
-```
-ssh ubuntu@IP_TURTLEBOT
-mdp: turtlebot4
+# Start the container
+./bash_scripts/start_docker.bash
 ```
 
-## Dans le docker
-3. Lancer l'environnement ROS2 de son docker avec la commande suivante dans son terminal :
-```angular2html
+Open another terminal in the running container with:
+
+```bash
+./bash_scripts/join_docker.bash
+```
+
+Build the project workspace inside the container:
+
+```bash
+cd ~/robmob_ws
+colcon build --symlink-install
+source install/setup.bash
+```
+
+The container uses host networking and privileged device access for ROS discovery, robot hardware, and graphical applications. Review `docker-compose.yaml` and `bash_scripts/start_docker.bash` before running it.
+
+## Run on a TurtleBot 4
+
+Connect to the robot using the network and access details provided for your TurtleBot 4. Do not commit robot credentials or network-specific values to the repository.
+
+Set the ROS domain to match the robot. If your setup uses a Fast DDS Discovery Server, also set its address:
+
+```bash
+export ROS_DOMAIN_ID=<robot-domain-id>
+export ROS_DISCOVERY_SERVER=<robot-ip>:11811
 ros_turtle
-```
-Avant d'effectuer d'autre commande il faut relancer daemon pour obtenir tous les topics du robot :
-```angular2html
 ros2 daemon stop
 ros2 daemon start
 ```
-ou
-```angular2html
-ros_daemon_restart
-```
-Remarque : Il faut souvent relancer cette commande si on effectue des changements de configuration de l'environnement ROS2 sinon ils ne sont pas pris en compte.
-On peut vérifier que la communication est bien établie en lançant la commande sur un terminal du docker et sur le robot puis comparer les topics :
-```angular2html
+
+Check that the robot topics are visible, then start the integrated launch:
+
+```bash
 ros2 topic list
-```
-On doit obtenir la liste des topics ROS2 du robot : 
-```angular2html
-/battery_state
-/cliff_intensity
-/cmd_audio
-/cmd_lightring
-/cmd_vel
-/color/preview/image
-/diagnostics
-/diagnostics_agg
-/diagnostics_toplevel_state
-/dock_status
-/function_calls
-/hazard_detection
-/imu
-/interface_buttons
-/ip
-/ir_intensity
-/ir_opcode
-/joint_states
-/joy
-/joy/set_feedback
-/kidnap_status
-/mobility_monitor/transition_event
-/mouse
-/oakd/rgb/preview/camera_info
-/oakd/rgb/preview/image_raw
-/oakd/rgb/preview/image_raw/compressed
-/oakd/rgb/preview/image_raw/compressedDepth
-/oakd/rgb/preview/image_raw/theora
-/odom
-/parameter_events
-/robot_description
-/robot_state/transition_event
-/rosout
-/scan
-/slip_status
-/static_transform/transition_event
-/stereo/depth
-/stop_status
-/tf
-/tf_static
-/wheel_status
-/wheel_ticks
-/wheel_vels
+ros2 launch launcher lanceur_3_reel.launch.py
 ```
 
-## Projet
-### Déplacement du robot
-Pour déplacer le robot dans l'environnement, il est possible d'utiliser le package teleop_twist_keyboard avec la commande :
-```
-ros2 run teleop_twist_keyboard teleop_twist_keyboard
-```
-On peut alors utiliser les touches i et j pour faire tourner et avance le turtlebot.
+The launch starts TurtleBot 4 SLAM and visualization, joystick teleoperation, path finding, and navigation. For SLAM alone, use the upstream launch files:
 
-### Génération de la carte
-Pour générer une carte il faut lancer la commande suivante depuis votre docker :
-```
+```bash
 ros2 launch turtlebot4_navigation slam.launch.py
-```
-Attention, il est important de lancer cette commande depuis le docker et non depuis le robot pour un bon fonctionnement du slam.
-Pour visualiser dans Rviz la carte générée en temps réel, il faut lancer la commande suivante :
-```
 ros2 launch turtlebot4_viz view_robot.launch.py
 ```
-Pour sauvegarder la carte générée, il faut lancer la commande suivante :
+
+## Run the Gazebo simulation
+
+The setup script fetches the TurtleBot 3 simulation repositories into `~/simulation_ws/src`. Build them in the container, then start the integrated simulation:
+
+```bash
+cd ~/simulation_ws
+colcon build --symlink-install
+source install/setup.bash
+ros2 launch launcher lanceur_3.launch.py
 ```
-ros2 service call /slam_toolbox/save_map slam_toolbox/srv/SaveMap "name:data: 'map_name'"
-```
-Si erreur de type :
-```
-Failed to populate field: 'SaveMap_Request' object has no attribute 'name:data'
-```
-alors essayer : 
-```
+
+See [SIMULATION_README.md](SIMULATION_README.md) for standalone simulation, SLAM, visualization, and map-saving commands.
+
+## Save a map
+
+After SLAM has generated a map, save it with:
+
+```bash
 ros2 run nav2_map_server map_saver_cli -f map_name
 ```
-On a alors deux fichiers map_name.pgm et map_name.yaml qui sont générés.
 
-### Post-traitement de la carte
-Il est possible de post-traiter la carte générée à l'aide du package Opencv. Voici un exemple de script python pour post-traiter la carte :
-```python
-import cv2
-# Load the map.pgm
-map = cv2.imread('my_map.pgm', cv2.IMREAD_GRAYSCALE)
-```
-Dans le fichier yaml, on peut récupérer les informations de résolution (m/pixel) de la carte.
+This creates `map_name.pgm` and `map_name.yaml` in the current directory.
 
+## Demos
 
+![TurtleBot 4 autonomous exploration in simulation](media/in_sim_area_exploration-ezgif.com-video-to-gif-converter.gif)
 
-ros_turtle() {
-    export RMW_IMPLEMENTATION=rmw_fastrtps_cpp
-    source /opt/ros/humble/setup.bash
+[Watch the real-world dynamic obstacle avoidance demo](media/in_real_dynamic_exploration_and_exploitataion1.mp4).
 
-    export ROS_SUPER_CLIENT=True
-    export ROS_DOMAIN_ID=30
-    export ROS_DISCOVERY_SERVER=192.168.1.42:11811
+## References
 
-    PS1="(humble turtle) $PS1"
-}
-
-
-#  ros2 run rqt_robot_monitor rqt_robot_monitor
+- [TurtleBot 4 User Manual](https://turtlebot.github.io/turtlebot4-user-manual/)
+- [ROS 2 Humble documentation](https://docs.ros.org/en/humble/)

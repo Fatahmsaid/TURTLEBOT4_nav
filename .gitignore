@@ -8,7 +8,7 @@ __pycache__/
 *.py[cod]
 *.egg-info/
 
-# --- Fichiers générés par Docker / Linux dans shared/ ---
+# --- Runtime data from the Docker home mount ---
 shared/.bash_history
 shared/.cache/
 shared/.config/
@@ -18,8 +18,16 @@ shared/.rviz2/
 shared/.ssh/
 shared/.ignition/
 shared/.ros/
+shared/.sdformat/
+shared/simulation_ws/
+shared/robmob_ws/build/
+shared/robmob_ws/install/
+shared/robmob_ws/log/
+shared/robmob_ws.zip
+shared/map*.pgm
+shared/map*.yaml
 
-# --- Archives et fichiers temporaires ---
+# --- Archives and temporary files ---
 *.zip
 *.log
 *.swp

@@ -34,8 +34,6 @@ class ArucoDetector(Node):
         self.image_subscription = self.create_subscription(Image, '/oakd/rgb/preview/image_raw', self.listener_callback, 10)
 
         # ros2 launch turtlebot4_bringup oakd.launch.py
-        # ssh ubuntu@192.168.42.50
-
         self.get_logger().info("Node started, detecting ArUco markers...")
 
         marker_length = 0.043  # en mètres

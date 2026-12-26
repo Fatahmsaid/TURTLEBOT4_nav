@@ -1,111 +1,68 @@
-# TURTLEBOT 3 GAZEBO
+# TurtleBot 3 Gazebo Simulation
 
-Comment réaliser une cartographie de l'environnement avec la simulation Turtlebot 3 ?
-
-## Table des matières
-
-1. [Démarrer le docker turtlebot4](#démarrer-le-docker-turtlebot4)
-2. [Build simulation_ws](#build-simulation_ws)
-3. [Lancer la simulation turtlebot3](#lancer-la-simulation-turtlebot3)
-4. [Lancement du SLAM](#lancement-du-slam)
-5. [Visualisation de la carte](#visualisation-de-la-carte)
-6. [Sauvegarde de la carte](#sauvegarde-de-la-carte)
-
-## Démarrer le docker turtlebot4
+This guide covers the TurtleBot 3 simulation included with the Docker development environment. Start the container from the repository root:
 
 ```bash
 ./bash_scripts/start_docker.bash
 ```
 
-puis pour avoir autant de terminaux que souhaité à l'intérieur du container
-vous pouvez lancer **terminator** dans le container turtlebot4
+Open another container terminal with `./bash_scripts/join_docker.bash`, then build the simulation workspace. The setup script downloads its source dependencies into `~/simulation_ws/src`.
 
 ```bash
-terminator
-```
-
-## Build simulation_ws
-
-La première fois que vous utilisez ce container, il faut build le workspace de simulation.
-Pour cela, il faut se placer dans le dossier simulation_ws puis lancer la commande colcon build
-
-```bash
-cd simulation_ws
+cd ~/simulation_ws
 colcon build --symlink-install
 source install/setup.bash
 ```
 
-## Lancer la simulation turtlebot3
+## Start the simulation
+
+Launch the default TurtleBot 3 world:
 
 ```bash
 ros2 launch turtlebot3_gazebo turtlebot3_world.launch.py
 ```
 
-Vous pouvez très bien utiliser un autre monde comme par exemple :
+Other available worlds include:
 
 ```bash
 ros2 launch turtlebot3_gazebo turtlebot3_dqn_stage2.launch.py
-```
-
-```bash
 ros2 launch turtlebot3_gazebo turtlebot3_house.launch.py
 ```
 
-## Lancement du SLAM
+The repository also provides an integrated launch file:
 
-Il existe plusieurs packages de SLAM pour ROS2, parmi eux :
+```bash
+ros2 launch launcher lanceur_3.launch.py
+```
 
-- slam_toolbox
-- cartographer
+## Run SLAM and visualize the map
+
+Use SLAM Toolbox or Cartographer with simulation time enabled:
 
 ```bash
 ros2 launch slam_toolbox online_async_launch.py use_sim_time:=True
 ```
 
-ou encore
+or:
 
 ```bash
 ros2 launch turtlebot3_cartographer cartographer.launch.py use_sim_time:=True
 ```
 
-Cette commande lancera aussi RVIZ2 avec une configuration par défaut.
-
-## Visualisation de la carte
-
-Lancer RVIZ2
+To start RViz separately:
 
 ```bash
 ros2 run rviz2 rviz2
 ```
 
-Vous pouvez ajouter les éléments suivants dans RVIZ2 par exemple :
+Add the `RobotModel`, `LaserScan`, `Map`, and `TF` displays as needed.
 
-- RobotModel
-- LaserScan
-- Map
-- TF
+## Save a map
 
-Il sera préférable par la suite de créer sa propre configuration RVIZ2
-et de lancer RVIZ2 avec cette configuration via un launch file.
-
-Pour sauvegarder votre configuration RVIZ2, aller dans **File -> Save Config As...**
-Et sauvegarder le fichier dans un nouveau dossier **rviz** se trouvant dans un package de votre workspace **robmob_ws**.
-
-Puis ajouter le chemin de ce fichier dans la configuration de votre package.
-Par exemple dans le setup.py de votre package :
-
-```python
-data_files=[
-        ("share/" + package_name + "/rviz", glob(os.path.join("rviz", "*.rviz"))),
-    ],
-```
-
-## Sauvegarde de la carte
-
-Pour sauvegarder la carte générée, il faut lancer la commande suivante :
+Save the generated occupancy grid from the container:
 
 ```bash
-ros2 run nav2_map_server map_saver_cli -f my_map
+ros2 run nav2_map_server map_saver_cli -f map_name
 ```
 
-Cela générera deux fichiers **my_map.pgm** et **my_map.yaml** dans le dossier courant.
+This creates `map_name.pgm` and `map_name.yaml` in the current directory.

@@ -57,12 +57,6 @@ RUN apt-get update && apt-get install -q -y --no-install-recommends \
     ros-humble-slam-toolbox \
     && rm -rf /var/lib/apt/lists/*
 
-#RUN apt install -q -y chrony \
-#    	ntp
-# ntp -> router's rapsberry ip
-# RUN with user root
-RUN echo "pool 192.168.42.100 prefer iburst" >> /etc/ntp.conf
-
 ARG C_USER
 ARG C_UID
 ARG C_GID
