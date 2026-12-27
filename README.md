@@ -13,9 +13,18 @@ ROS 2 packages and a Docker-based development environment for SLAM, autonomous e
 
 The custom ROS 2 packages are in [`shared/robmob_ws/src`](shared/robmob_ws/src). The integrated TurtleBot 4 launch file is `launcher/lanceur_3_reel.launch.py`; the TurtleBot 3 Gazebo launch file is `launcher/lanceur_3.launch.py`.
 
+## Demos
+
+### TurtleBot 4 autonomous exploration in simulation
+![TurtleBot 4 autonomous exploration in simulation](media/in_sim_area_exploration-ezgif.com-video-to-gif-converter.gif)
+
+### Real-world dynamic obstacle avoidance
+![Real-world dynamic obstacle avoidance demo](media/in_real_dynamic_exploration_and_exploitataion1.gif)
+
+
 ## Requirements
 
-- Ubuntu 22.04
+- Ubuntu LTS
 - Docker Engine and the Docker Compose plugin
 - An X11 desktop session to run RViz and Gazebo from the container
 
