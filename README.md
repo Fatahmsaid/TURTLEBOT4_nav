@@ -107,14 +107,6 @@ ros2 run nav2_map_server map_saver_cli -f map_name
 
 This creates `map_name.pgm` and `map_name.yaml` in the current directory.
 
-## Demos
-
-### TurtleBot 4 autonomous exploration in simulation
-![TurtleBot 4 autonomous exploration in simulation](media/in_sim_area_exploration-ezgif.com-video-to-gif-converter.gif)
-
-### Real-world dynamic obstacle avoidance
-![Real-world dynamic obstacle avoidance demo](media/in_real_dynamic_exploration_and_exploitataion1.gif)
-
 ## References
 
 - [TurtleBot 4 User Manual](https://turtlebot.github.io/turtlebot4-user-manual/)
